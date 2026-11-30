@@ -17,13 +17,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/elf",
     "content_type": "platform_release",
     "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "National Lampoon's Christmas Vacation",
@@ -41,37 +41,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
-  },
-  {
-    "title": "Tony",
-    "year": 2026,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 3 trending movie on Hbo Max. A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/344830147/s592/tony-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/344830147/s592/tony-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/tony-2026",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/tony-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Thanksgiving",
@@ -79,7 +55,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2023-01-01",
-    "overview": "Top 4 trending movie on Hbo Max. After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan.",
+    "overview": "Top 3 trending movie on Hbo Max. After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan.",
     "genres": [
       "Horror",
       "Thriller"
@@ -89,13 +65,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/thanksgiving-2023",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/thanksgiving-2023",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
+  },
+  {
+    "title": "Tony",
+    "year": 2026,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2026-01-01",
+    "overview": "Top 4 trending movie on Hbo Max. A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/344830147/s592/tony-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/344830147/s592/tony-2026.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/tony-2026",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/tony-2026",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Little Fockers",
@@ -113,13 +113,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/little-fockers",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/little-fockers",
     "content_type": "platform_release",
     "published_at": "2010-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Dune",
@@ -138,62 +138,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-2021",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-2021",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
-  },
-  {
-    "title": "The Invite",
-    "year": 2026,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 7 trending movie on Hbo Max. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
-  },
-  {
-    "title": "Night of the Living Dead",
-    "year": 1968,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "1968-01-01",
-    "overview": "Top 8 trending movie on Hbo Max. A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
-    "genres": [
-      "Horror",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/354325626/s592/night-of-the-living-dead.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354325626/s592/night-of-the-living-dead.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/night-of-the-living-dead",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/night-of-the-living-dead",
-    "content_type": "platform_release",
-    "published_at": "1968-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "A Christmas Story",
@@ -201,7 +152,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "1983-01-01",
-    "overview": "Top 9 trending movie on Hbo Max. In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+    "overview": "Top 7 trending movie on Hbo Max. In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
     "genres": [
       "Comedy",
       "Drama",
@@ -213,13 +164,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
     "content_type": "platform_release",
     "published_at": "1983-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
+  },
+  {
+    "title": "The Invite",
+    "year": 2026,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2026-01-01",
+    "overview": "Top 8 trending movie on Hbo Max. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Backrooms",
@@ -227,7 +203,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 10 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
+    "overview": "Top 9 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
     "genres": [
       "Horror",
       "Sci-Fi",
@@ -238,13 +214,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/backrooms",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/backrooms",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
+  },
+  {
+    "title": "Night of the Living Dead",
+    "year": 1968,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "1968-01-01",
+    "overview": "Top 10 trending movie on Hbo Max. A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/354325626/s592/night-of-the-living-dead.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/354325626/s592/night-of-the-living-dead.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/night-of-the-living-dead",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/night-of-the-living-dead",
+    "content_type": "platform_release",
+    "published_at": "1968-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "The Gilded Age",
@@ -261,13 +261,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Friends",
@@ -285,13 +285,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/friends",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/friends",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "The Pitt",
@@ -308,37 +308,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
-  },
-  {
-    "title": "War",
-    "year": 2026,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 4 trending series on Hbo Max. Two top London law firms clash over a shocking divorce case that rocks the legal world, with elite attorneys from Cathcarts and Taylor and Byrne battling for supremacy.",
-    "genres": [
-      "Drama",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/354890779/s592/war-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354890779/s592/war-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/war-2026",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/war-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Nathan for You",
@@ -346,7 +322,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2013-01-01",
-    "overview": "Top 5 trending series on Hbo Max. Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
+    "overview": "Top 4 trending series on Hbo Max. Nathan Fielder uses his business degree and life experiences to help real small businesses turn a profit.",
     "genres": [
       "Comedy",
       "Documentary"
@@ -356,13 +332,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/nathan-for-you",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/nathan-for-you",
     "content_type": "platform_release",
     "published_at": "2013-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Oobah: Scams for a Better Tomorrow",
@@ -370,7 +346,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 6 trending series on Hbo Max. Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
+    "overview": "Top 5 trending series on Hbo Max. Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
     "genres": [
       "Comedy",
       "Documentary",
@@ -381,13 +357,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/oobah-scams-for-a-better-tomorrow",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/oobah-scams-for-a-better-tomorrow",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "The West Wing",
@@ -395,7 +371,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "1999-01-01",
-    "overview": "Top 7 trending series on Hbo Max. The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life.",
+    "overview": "Top 6 trending series on Hbo Max. The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life.",
     "genres": [
       "Drama"
     ],
@@ -404,13 +380,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-west-wing",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-west-wing",
     "content_type": "platform_release",
     "published_at": "1999-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Schitt's Creek",
@@ -418,7 +394,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2015-01-01",
-    "overview": "Top 8 trending series on Hbo Max. Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
+    "overview": "Top 7 trending series on Hbo Max. Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
     "genres": [
       "Comedy"
     ],
@@ -427,13 +403,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/schitts-creek",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/schitts-creek",
     "content_type": "platform_release",
     "published_at": "2015-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
     "title": "Mad Men",
@@ -441,7 +417,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2007-01-01",
-    "overview": "Top 9 trending series on Hbo Max. A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
+    "overview": "Top 8 trending series on Hbo Max. A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
     "genres": [
       "Drama"
     ],
@@ -450,35 +426,63 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/mad-men",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/mad-men",
     "content_type": "platform_release",
     "published_at": "2007-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "updated_at": "2026-11-30T16:26:42Z"
   },
   {
-    "title": "Billions",
-    "year": 2016,
+    "title": "The Rehearsal",
+    "year": 2022,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2016-01-01",
-    "overview": "Top 10 trending series on Hbo Max. Shrewd, savvy U.S. Attorney Chuck Rhoades and the brilliant, ambitious hedge fund king Bobby \"Axe\" Axelrod are on an explosive collision course, with each using all of his considerable smarts, power and influence to outmaneuver the other. The stakes are in the billions in this timely, provocative series.",
+    "release_date": "2022-01-01",
+    "overview": "Top 9 trending series on Hbo Max. Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
     "genres": [
-      "Drama"
+      "Comedy",
+      "Documentary"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/258685860/s592/billions.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/258685860/s592/billions.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/331181889/s592/the-rehearsal.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/331181889/s592/the-rehearsal.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/billions",
-    "scraped_at": "2026-11-29T13:54:13+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-rehearsal",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/billions",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-rehearsal",
     "content_type": "platform_release",
-    "published_at": "2016-01-01T00:00:00Z",
-    "updated_at": "2026-11-29T13:54:13Z"
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T16:26:42Z"
+  },
+  {
+    "title": "Lanterns",
+    "year": 2026,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2026-01-01",
+    "overview": "Top 10 trending series on Hbo Max. Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/347103107/s592/lanterns.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/347103107/s592/lanterns.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/lanterns",
+    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/lanterns",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T16:26:42Z"
   }
 ]
