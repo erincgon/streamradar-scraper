@@ -16,13 +16,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "Planes, Trains and Automobiles",
@@ -40,13 +40,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/planes-trains-and-automobiles",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/planes-trains-and-automobiles",
     "content_type": "platform_release",
     "published_at": "1987-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "Spider-Man: Brand New Day",
@@ -64,39 +64,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/spider-man-brand-new-day",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/spider-man-brand-new-day",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
-  },
-  {
-    "title": "A Charlie Brown Thanksgiving",
-    "year": 1973,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "1973-01-01",
-    "overview": "Top 4 trending movie on Prime Video. Turkey, cranberries, pumpkin pie... and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! The fun begins when Peppermint Patty invites herself and her pals to Charlie Brown's house for a REALLY big turkey party. Good grief! All our hero can cook is cold cereal and maybe toast. Is Charlie Brown doomed? Not when Linus, Snoopy and Woodstock chip in to save the (Thanksgiving) Day. With such good friends, Charlie Brown...",
-    "genres": [
-      "Animation",
-      "Comedy",
-      "Drama",
-      "Family"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/182624673/s592/a-charlie-brown-thanksgiving.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/182624673/s592/a-charlie-brown-thanksgiving.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/a-charlie-brown-thanksgiving",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/a-charlie-brown-thanksgiving",
-    "content_type": "platform_release",
-    "published_at": "1973-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "The Mosquito Bowl",
@@ -104,7 +78,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 5 trending movie on Prime Video. After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
+    "overview": "Top 4 trending movie on Prime Video. After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
     "genres": [
       "Drama",
       "History",
@@ -116,13 +90,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-mosquito-bowl-a-game-of-life-and-death-in-world-war-ii",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-mosquito-bowl-a-game-of-life-and-death-in-world-war-ii",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "Elf",
@@ -130,7 +104,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2003-01-01",
-    "overview": "Top 6 trending movie on Prime Video. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+    "overview": "Top 5 trending movie on Prime Video. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
     "genres": [
       "Comedy",
       "Family",
@@ -142,13 +116,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/elf",
     "content_type": "platform_release",
     "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "National Lampoon's Christmas Vacation",
@@ -156,7 +130,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "1989-01-01",
-    "overview": "Top 7 trending movie on Prime Video. It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+    "overview": "Top 6 trending movie on Prime Video. It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
     "genres": [
       "Comedy",
       "European"
@@ -166,91 +140,115 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
-    "title": "The Hunger Games",
-    "year": 2012,
+    "title": "A Charlie Brown Thanksgiving",
+    "year": 1973,
     "type": "movie",
     "platform": "prime_video",
-    "release_date": "2012-01-01",
-    "overview": "Top 8 trending movie on Prime Video. In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
+    "release_date": "1973-01-01",
+    "overview": "Top 7 trending movie on Prime Video. Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful.",
     "genres": [
-      "Action",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/335161995/s592/the-hunger-games.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/335161995/s592/the-hunger-games.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-hunger-games",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-hunger-games",
-    "content_type": "platform_release",
-    "published_at": "2012-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
-  },
-  {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 9 trending movie on Prime Video. Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "genres": [
-      "Action",
-      "Fantasy",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/344313341/s592/the-hunger-games-sunrise-on-the-reaping.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/344313341/s592/the-hunger-games-sunrise-on-the-reaping.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
-  },
-  {
-    "title": "Coyote vs. Acme",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 10 trending movie on Prime Video. After enduring years of malfunctioning products, Wile E. Coyote teams up with a local personal injury attorney to take on ACME, the manufacturer of anything and everything used by the Looney Tunes characters.",
-    "genres": [
-      "Action",
       "Animation",
       "Comedy",
-      "Family",
-      "Fantasy"
+      "Drama",
+      "Family"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/348247945/s592/coyote-vs-acme.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/348247945/s592/coyote-vs-acme.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/182624673/s592/a-charlie-brown-thanksgiving.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/182624673/s592/a-charlie-brown-thanksgiving.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/coyote-vs-acme",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/a-charlie-brown-thanksgiving",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/coyote-vs-acme",
+    "article_url": "https://www.justwatch.com/us/movie/a-charlie-brown-thanksgiving",
+    "content_type": "platform_release",
+    "published_at": "1973-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T23:21:35Z"
+  },
+  {
+    "title": "Way of the Warrior Kid",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 8 trending movie on Prime Video. A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Family",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/356296095/s592/way-of-the-warrior-kid.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356296095/s592/way-of-the-warrior-kid.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/way-of-the-warrior-kid",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/way-of-the-warrior-kid",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
+  },
+  {
+    "title": "Runner",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 9 trending movie on Prime Video. A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl.",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/356340022/s592/runner-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356340022/s592/runner-2026.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/runner-2026",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/runner-2026",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T23:21:35Z"
+  },
+  {
+    "title": "Home Alone",
+    "year": 1990,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "1990-01-01",
+    "overview": "Top 10 trending movie on Prime Video. Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/263107555/s592/home-alone.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/263107555/s592/home-alone.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/home-alone",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/home-alone",
+    "content_type": "platform_release",
+    "published_at": "1990-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "Blade Runner 2099",
@@ -270,13 +268,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/blade-runner-2099",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/blade-runner-2099",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "Dig",
@@ -293,38 +291,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/dig-2026",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/dig-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
-  },
-  {
-    "title": "Yellowjackets",
-    "year": 2021,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2021-01-01",
-    "overview": "Top 3 trending series on Prime Video. A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
-    "genres": [
-      "Drama",
-      "Horror",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/326089463/s592/yellowjackets.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/326089463/s592/yellowjackets.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/yellowjackets",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/yellowjackets",
-    "content_type": "platform_release",
-    "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "FROM",
@@ -332,7 +305,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2022-01-01",
-    "overview": "Top 4 trending series on Prime Video. Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+    "overview": "Top 3 trending series on Prime Video. Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
     "genres": [
       "Drama",
       "Fantasy",
@@ -345,13 +318,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/from",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/from",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "The Hunting Wives",
@@ -359,7 +332,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2025-01-01",
-    "overview": "Top 5 trending series on Prime Video. Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+    "overview": "Top 4 trending series on Prime Video. Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
     "genres": [
       "Drama",
       "Thriller"
@@ -369,13 +342,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-hunting-wives",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-hunting-wives",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "The Story of Film: An Odyssey",
@@ -383,7 +356,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2011-01-01",
-    "overview": "Top 6 trending series on Prime Video. A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
+    "overview": "Top 5 trending series on Prime Video. A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
     "genres": [
       "Documentary",
       "European",
@@ -394,13 +367,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
     "content_type": "platform_release",
     "published_at": "2011-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
+  },
+  {
+    "title": "Yellowjackets",
+    "year": 2021,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "2021-01-01",
+    "overview": "Top 6 trending series on Prime Video. A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/326089463/s592/yellowjackets.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/326089463/s592/yellowjackets.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/yellowjackets",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/yellowjackets",
+    "content_type": "platform_release",
+    "published_at": "2021-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "The Lord of the Rings: The Rings of Power",
@@ -420,13 +418,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-lord-of-the-rings-the-rings-of-power",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-lord-of-the-rings-the-rings-of-power",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "Nocturne",
@@ -445,37 +443,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/nocturne",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/nocturne",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
-  },
-  {
-    "title": "MobLand",
-    "year": 2025,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2025-01-01",
-    "overview": "Top 9 trending series on Prime Video. Two mob families clash in a war that threatens to topple empires and lives.",
-    "genres": [
-      "Crime",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/354739547/s592/mobland.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354739547/s592/mobland.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/mobland",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/mobland",
-    "content_type": "platform_release",
-    "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
   },
   {
     "title": "The Lowdown",
@@ -483,7 +457,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2025-01-01",
-    "overview": "Top 10 trending series on Prime Video. A determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth.",
+    "overview": "Top 9 trending series on Prime Video. A determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth.",
     "genres": [
       "Comedy",
       "Crime",
@@ -497,12 +471,35 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-sensitive-kind",
-    "scraped_at": "2026-11-30T16:26:42+00:00",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-sensitive-kind",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T16:26:42Z"
+    "updated_at": "2026-12-01T23:21:35Z"
+  },
+  {
+    "title": "The Gilded Age",
+    "year": 2022,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "2022-01-01",
+    "overview": "Top 10 trending series on Prime Video. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+    "genres": [
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "scraped_at": "2026-12-01T23:21:35+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "content_type": "platform_release",
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T23:21:35Z"
   }
 ]
