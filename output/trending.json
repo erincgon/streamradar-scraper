@@ -1,5 +1,26 @@
 [
   {
+    "title": "BritBox: best new shows & films streaming this week",
+    "year": 2026,
+    "type": "movie",
+    "platform": "multi_platform",
+    "release_date": "2026-12-05",
+    "overview": "BritBox: best new shows & films streaming this week ScreenHub Australia",
+    "genres": [],
+    "poster_image_url": null,
+    "backdrop_image_url": null,
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.screenhub.com.au/news/article/more-new-gear-for-hire-215118-1373559/",
+    "scraped_at": "2026-12-06T14:10:52+00:00",
+    "source_name": "ScreenHub Australia",
+    "source_domain": "screenhub.com.au",
+    "article_url": "https://www.screenhub.com.au/news/article/more-new-gear-for-hire-215118-1373559/",
+    "content_type": "trending",
+    "published_at": "2026-12-05T00:00:00Z",
+    "updated_at": "2026-12-06T14:10:52Z"
+  },
+  {
     "title": "StreamRadar Trending Spotlight",
     "year": 2026,
     "type": "movie",
@@ -14,13 +35,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.imdb.com/chart/moviemeter/",
-    "scraped_at": "2026-12-05T14:00:23+00:00",
+    "scraped_at": "2026-12-06T14:10:52+00:00",
     "source_name": "IMDb",
     "source_domain": "imdb.com",
     "article_url": "https://www.imdb.com/chart/moviemeter/",
     "content_type": "trending",
     "published_at": "2026-05-08T00:00:00Z",
-    "updated_at": "2026-12-05T14:00:23Z"
+    "updated_at": "2026-12-06T14:10:52Z"
   },
   {
     "title": "StreamRadar TV Buzz",
@@ -37,12 +58,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.imdb.com/chart/tvmeter/",
-    "scraped_at": "2026-12-05T14:00:23+00:00",
+    "scraped_at": "2026-12-06T14:10:52+00:00",
     "source_name": "IMDb",
     "source_domain": "imdb.com",
     "article_url": "https://www.imdb.com/chart/tvmeter/",
     "content_type": "trending",
     "published_at": "2026-05-08T00:00:00Z",
-    "updated_at": "2026-12-05T14:00:23Z"
+    "updated_at": "2026-12-06T14:10:52Z"
   }
 ]
