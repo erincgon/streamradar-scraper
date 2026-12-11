@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
     "published_at": "1990-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -42,38 +42,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
-  },
-  {
-    "title": "Jingle All the Way",
-    "year": 1996,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "1996-01-01",
-    "overview": "Top 3 trending movie on Disney Plus. Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Family"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/206714478/s592/jingle-all-the-way-1.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/206714478/s592/jingle-all-the-way-1.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "content_type": "platform_release",
-    "published_at": "1996-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "The Santa Clause",
@@ -81,7 +56,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "1994-01-01",
-    "overview": "Top 4 trending movie on Disney Plus. On Christmas Eve, divorced dad Scott Calvin and his son discover Santa Claus has fallen off their roof. When Scott takes the reins of the magical sleigh, he finds he is now the new Santa, and must convince a world of disbelievers, including himself.",
+    "overview": "Top 3 trending movie on Disney Plus. On Christmas Eve, divorced dad Scott Calvin and his son discover Santa Claus has fallen off their roof. When Scott takes the reins of the magical sleigh, he finds he is now the new Santa, and must convince a world of disbelievers, including himself.",
     "genres": [
       "Comedy",
       "Drama",
@@ -93,13 +68,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-santa-clause",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-santa-clause",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
+  },
+  {
+    "title": "Jingle All the Way",
+    "year": 1996,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "1996-01-01",
+    "overview": "Top 4 trending movie on Disney Plus. Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/206714478/s592/jingle-all-the-way-1.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/206714478/s592/jingle-all-the-way-1.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
+    "content_type": "platform_release",
+    "published_at": "1996-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Home Alone 2: Lost in New York",
@@ -119,13 +119,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Spider-Man: Across the Spider-Verse",
@@ -146,13 +146,39 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/spider-man-into-the-spider-verse-2",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/spider-man-into-the-spider-verse-2",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
+  },
+  {
+    "title": "Miracle on 34th Street",
+    "year": 1947,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "1947-01-01",
+    "overview": "Top 7 trending movie on Disney Plus. Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Family",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/181559139/s592/miracle-on-34th-street.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/181559139/s592/miracle-on-34th-street.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
+    "content_type": "platform_release",
+    "published_at": "1947-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Toy Story 5",
@@ -160,7 +186,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2026-01-01",
-    "overview": "Top 7 trending movie on Disney Plus. When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+    "overview": "Top 8 trending movie on Disney Plus. When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
     "genres": [
       "Action",
       "Animation",
@@ -173,90 +199,66 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/toy-story-5",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/toy-story-5",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
-    "title": "The Mandalorian and Grogu",
-    "year": 2026,
+    "title": "A Christmas Carol",
+    "year": 2009,
     "type": "movie",
     "platform": "disney_plus",
-    "release_date": "2026-01-01",
-    "overview": "Top 8 trending movie on Disney Plus. Once a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure.",
-    "genres": [
-      "Action",
-      "Family",
-      "Fantasy",
-      "Sci-Fi"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/354570032/s592/the-mandalorian-and-grogu.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354570032/s592/the-mandalorian-and-grogu.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-mandalorian-and-grogu",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-mandalorian-and-grogu",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
-  },
-  {
-    "title": "The Nightmare Before Christmas",
-    "year": 1993,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "1993-01-01",
-    "overview": "Top 9 trending movie on Disney Plus. Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
+    "release_date": "2009-01-01",
+    "overview": "Top 9 trending movie on Disney Plus. Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
     "genres": [
       "Animation",
-      "Family",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/115561076/s592/the-nightmare-before-christmas.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/115561076/s592/the-nightmare-before-christmas.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-nightmare-before-christmas",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-nightmare-before-christmas",
-    "content_type": "platform_release",
-    "published_at": "1993-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
-  },
-  {
-    "title": "Miracle on 34th Street",
-    "year": 1947,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "1947-01-01",
-    "overview": "Top 10 trending movie on Disney Plus. Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
-    "genres": [
       "Comedy",
       "Drama",
+      "European",
       "Family",
       "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/181559139/s592/miracle-on-34th-street.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/181559139/s592/miracle-on-34th-street.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/310495504/s592/a-christmas-carol-2009.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/310495504/s592/a-christmas-carol-2009.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/a-christmas-carol-2009",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
+    "article_url": "https://www.justwatch.com/us/movie/a-christmas-carol-2009",
     "content_type": "platform_release",
-    "published_at": "1947-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "published_at": "2009-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:14Z"
+  },
+  {
+    "title": "Noelle",
+    "year": 2019,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "2019-01-01",
+    "overview": "Top 10 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "content_type": "platform_release",
+    "published_at": "2019-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -276,13 +278,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "VisionQuest",
@@ -301,13 +303,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "The Bear",
@@ -325,13 +327,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "The Simpsons",
@@ -349,13 +351,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Pokémon",
@@ -378,13 +380,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/pokemon",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/pokemon",
     "content_type": "platform_release",
     "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Loki",
@@ -404,13 +406,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/loki",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/loki",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Grey's Anatomy",
@@ -428,13 +430,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
     "content_type": "platform_release",
     "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
+  },
+  {
+    "title": "How I Met Your Mother",
+    "year": 2005,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2005-01-01",
+    "overview": "Top 8 trending series on Disney Plus. A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/178160024/s592/how-i-met-your-mother.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/178160024/s592/how-i-met-your-mother.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
+    "content_type": "platform_release",
+    "published_at": "2005-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
     "title": "Andor",
@@ -442,7 +469,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2022-01-01",
-    "overview": "Top 8 trending series on Disney Plus. In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
+    "overview": "Top 9 trending series on Disney Plus. In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
     "genres": [
       "Action",
       "Drama",
@@ -456,61 +483,40 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/andor",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/andor",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "updated_at": "2026-12-11T21:37:14Z"
   },
   {
-    "title": "How I Met Your Mother",
-    "year": 2005,
+    "title": "Miraculous: Les aventures de Ladybug et Chat Noir",
+    "year": 2015,
     "type": "series",
     "platform": "disney_plus",
-    "release_date": "2005-01-01",
-    "overview": "Top 9 trending series on Disney Plus. A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
+    "release_date": "2015-01-01",
+    "overview": "Top 10 trending series on Disney Plus. Miraculous superheroes Ladybug and Cat Noir protect the city of Paris from akumatized villains.",
     "genres": [
+      "Action",
+      "Animation",
       "Comedy",
-      "Drama",
+      "Family",
+      "Fantasy",
       "Romance"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/178160024/s592/how-i-met-your-mother.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/178160024/s592/how-i-met-your-mother.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/329560351/s592/miraculous-tales-of-ladybug-and-cat-noir.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/329560351/s592/miraculous-tales-of-ladybug-and-cat-noir.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/miraculous-tales-of-ladybug-and-cat-noir",
+    "scraped_at": "2026-12-11T21:37:14+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
+    "article_url": "https://www.justwatch.com/us/tv-show/miraculous-tales-of-ladybug-and-cat-noir",
     "content_type": "platform_release",
-    "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
-  },
-  {
-    "title": "Scrubs",
-    "year": 2001,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2001-01-01",
-    "overview": "Top 10 trending series on Disney Plus. In the unreal world of Sacred Heart Hospital, John \"J.D.\" Dorian learns the ways of medicine, friendship and life.",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/179234265/s592/scrubs.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/179234265/s592/scrubs.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/scrubs",
-    "scraped_at": "2026-12-10T20:28:32+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/scrubs",
-    "content_type": "platform_release",
-    "published_at": "2001-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:32Z"
+    "published_at": "2015-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:14Z"
   }
 ]

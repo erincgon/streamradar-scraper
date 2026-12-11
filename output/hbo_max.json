@@ -16,13 +16,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Dune",
@@ -41,13 +41,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-2021",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-2021",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Elf",
@@ -67,13 +67,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/elf",
     "content_type": "platform_release",
     "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "National Lampoon's Christmas Vacation",
@@ -91,13 +91,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Dune: Part Two",
@@ -116,38 +116,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
-    "title": "Backrooms",
-    "year": 2026,
+    "title": "The Polar Express",
+    "year": 2004,
     "type": "movie",
     "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 6 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
+    "release_date": "2004-01-01",
+    "overview": "Top 6 trending movie on Hbo Max. When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
     "genres": [
-      "Horror",
-      "Sci-Fi",
-      "Thriller"
+      "Animation",
+      "Family",
+      "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/190111218/s592/the-polar-express.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/190111218/s592/the-polar-express.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/backrooms",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/the-polar-express",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/backrooms",
+    "article_url": "https://www.justwatch.com/us/movie/the-polar-express",
     "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "published_at": "2004-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "The End of Oak Street",
@@ -166,13 +166,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/flowervale-street",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/flowervale-street",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Christmas with the Kranks",
@@ -190,38 +190,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
     "content_type": "platform_release",
     "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
-    "title": "The Polar Express",
-    "year": 2004,
+    "title": "Backrooms",
+    "year": 2026,
     "type": "movie",
     "platform": "hbo_max",
-    "release_date": "2004-01-01",
-    "overview": "Top 9 trending movie on Hbo Max. When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+    "release_date": "2026-01-01",
+    "overview": "Top 9 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
     "genres": [
-      "Animation",
-      "Family",
-      "Fantasy"
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/190111218/s592/the-polar-express.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/190111218/s592/the-polar-express.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-polar-express",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/backrooms",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-polar-express",
+    "article_url": "https://www.justwatch.com/us/movie/backrooms",
     "content_type": "platform_release",
-    "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "A Christmas Story",
@@ -241,36 +241,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
     "content_type": "platform_release",
     "published_at": "1983-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
-  },
-  {
-    "title": "The Gilded Age",
-    "year": 2022,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2022-01-01",
-    "overview": "Top 1 trending series on Hbo Max. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-    "genres": [
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "content_type": "platform_release",
-    "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Strike",
@@ -278,7 +255,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2017-01-01",
-    "overview": "Top 2 trending series on Hbo Max. A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+    "overview": "Top 1 trending series on Hbo Max. A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
     "genres": [
       "Crime",
       "Drama",
@@ -289,13 +266,36 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
     "content_type": "platform_release",
     "published_at": "2017-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
+  },
+  {
+    "title": "The Gilded Age",
+    "year": 2022,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2022-01-01",
+    "overview": "Top 2 trending series on Hbo Max. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+    "genres": [
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "content_type": "platform_release",
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Abbott Elementary",
@@ -312,13 +312,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/abbott-elementary",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/abbott-elementary",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "It's Florida, Man.",
@@ -337,37 +337,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/its-florida-man",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/its-florida-man",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
-  },
-  {
-    "title": "South Park",
-    "year": 1997,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "1997-01-01",
-    "overview": "Top 5 trending series on Hbo Max. Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-    "genres": [
-      "Animation",
-      "Comedy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/138472468/s592/south-park.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/138472468/s592/south-park.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/south-park",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/south-park",
-    "content_type": "platform_release",
-    "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Blue Lights",
@@ -375,7 +351,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2023-01-01",
-    "overview": "Top 6 trending series on Hbo Max. Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
+    "overview": "Top 5 trending series on Hbo Max. Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
     "genres": [
       "Crime",
       "Drama",
@@ -386,13 +362,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/blue-lights",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/blue-lights",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "Georgie & Mandy's First Marriage",
@@ -400,7 +376,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2024-01-01",
-    "overview": "Top 7 trending series on Hbo Max. Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
+    "overview": "Top 6 trending series on Hbo Max. Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
     "genres": [
       "Comedy"
     ],
@@ -409,13 +385,59 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/georgie-and-mandys-first-marriage",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/georgie-and-mandys-first-marriage",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
+  },
+  {
+    "title": "Mad Men",
+    "year": 2007,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2007-01-01",
+    "overview": "Top 7 trending series on Hbo Max. A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
+    "genres": [
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/176952716/s592/mad-men.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/176952716/s592/mad-men.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/mad-men",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/mad-men",
+    "content_type": "platform_release",
+    "published_at": "2007-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:13Z"
+  },
+  {
+    "title": "The Pitt",
+    "year": 2025,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2025-01-01",
+    "overview": "Top 8 trending series on Hbo Max. The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+    "genres": [
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/326276773/s592/the-pitt.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/326276773/s592/the-pitt.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
+    "content_type": "platform_release",
+    "published_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
     "title": "War",
@@ -423,7 +445,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 8 trending series on Hbo Max. Two top London law firms clash over a shocking divorce case that rocks the legal world, with elite attorneys from Cathcarts and Taylor and Byrne battling for supremacy.",
+    "overview": "Top 9 trending series on Hbo Max. Two top London law firms clash over a shocking divorce case that rocks the legal world, with elite attorneys from Cathcarts and Taylor and Byrne battling for supremacy.",
     "genres": [
       "Drama",
       "Thriller"
@@ -433,58 +455,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/war-2026",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/war-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "updated_at": "2026-12-11T21:37:13Z"
   },
   {
-    "title": "Mad Men",
-    "year": 2007,
+    "title": "Silent Night",
+    "year": 2026,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2007-01-01",
-    "overview": "Top 9 trending series on Hbo Max. A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
+    "release_date": "2026-01-01",
+    "overview": "Top 10 trending series on Hbo Max. Follow the aftermath of a brutal Christmas Eve crime and its impact on a rural Polish community.",
     "genres": [
-      "Drama"
+      "Crime",
+      "Drama",
+      "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/176952716/s592/mad-men.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/176952716/s592/mad-men.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/356877599/s592/silent-night.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356877599/s592/silent-night.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/mad-men",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/silent-night",
+    "scraped_at": "2026-12-11T21:37:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/mad-men",
+    "article_url": "https://www.justwatch.com/us/tv-show/silent-night",
     "content_type": "platform_release",
-    "published_at": "2007-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
-  },
-  {
-    "title": "The Pitt",
-    "year": 2025,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2025-01-01",
-    "overview": "Top 10 trending series on Hbo Max. The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
-    "genres": [
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/326276773/s592/the-pitt.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/326276773/s592/the-pitt.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
-    "scraped_at": "2026-12-10T20:28:31+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
-    "content_type": "platform_release",
-    "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-10T20:28:31Z"
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-11T21:37:13Z"
   }
 ]
