@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
     "published_at": "1990-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -34,21 +34,20 @@
       "Comedy",
       "Drama",
       "Family",
-      "Fantasy",
-      "Music"
+      "Fantasy"
     ],
     "poster_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
     "backdrop_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "The Santa Clause",
@@ -68,13 +67,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-santa-clause",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-santa-clause",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Jingle All the Way",
@@ -93,13 +92,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
     "content_type": "platform_release",
     "published_at": "1996-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Home Alone 2: Lost in New York",
@@ -119,13 +118,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Spider-Man: Across the Spider-Verse",
@@ -146,13 +145,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/spider-man-into-the-spider-verse-2",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/spider-man-into-the-spider-verse-2",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Miracle on 34th Street",
@@ -172,13 +171,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
     "content_type": "platform_release",
     "published_at": "1947-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Toy Story 5",
@@ -199,41 +198,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/toy-story-5",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/toy-story-5",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
-    "title": "A Christmas Carol",
-    "year": 2009,
+    "title": "Noelle",
+    "year": 2019,
     "type": "movie",
     "platform": "disney_plus",
-    "release_date": "2009-01-01",
-    "overview": "Top 9 trending movie on Disney Plus. Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+    "release_date": "2019-01-01",
+    "overview": "Top 9 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
     "genres": [
-      "Animation",
       "Comedy",
-      "Drama",
-      "European",
       "Family",
       "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/310495504/s592/a-christmas-carol-2009.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/310495504/s592/a-christmas-carol-2009.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/a-christmas-carol-2009",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/a-christmas-carol-2009",
+    "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
     "content_type": "platform_release",
-    "published_at": "2009-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "published_at": "2019-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Avengers Endgame: Encore",
@@ -251,13 +247,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/avengers-endgame-encore-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/avengers-endgame-encore-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -277,13 +273,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "VisionQuest",
@@ -302,13 +298,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "The Bear",
@@ -326,13 +322,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Pokémon",
@@ -355,13 +351,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/pokemon",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/pokemon",
     "content_type": "platform_release",
     "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "The Simpsons",
@@ -379,13 +375,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Loki",
@@ -405,37 +401,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/loki",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/loki",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "Grey's Anatomy",
-    "year": 2005,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2005-01-01",
-    "overview": "Top 7 trending series on Disney Plus. A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
-    "content_type": "platform_release",
-    "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "How I Met Your Mother",
@@ -443,7 +415,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2005-01-01",
-    "overview": "Top 8 trending series on Disney Plus. A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
+    "overview": "Top 7 trending series on Disney Plus. A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
     "genres": [
       "Comedy",
       "Drama",
@@ -454,41 +426,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
     "content_type": "platform_release",
     "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
-    "title": "Miraculous: Les aventures de Ladybug et Chat Noir",
-    "year": 2015,
+    "title": "Grey's Anatomy",
+    "year": 2005,
     "type": "series",
     "platform": "disney_plus",
-    "release_date": "2015-01-01",
-    "overview": "Top 9 trending series on Disney Plus. Miraculous superheroes Ladybug and Cat Noir protect the city of Paris from akumatized villains.",
+    "release_date": "2005-01-01",
+    "overview": "Top 8 trending series on Disney Plus. A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
     "genres": [
-      "Action",
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy",
+      "Drama",
       "Romance"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/329560351/s592/miraculous-tales-of-ladybug-and-cat-noir.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/329560351/s592/miraculous-tales-of-ladybug-and-cat-noir.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/miraculous-tales-of-ladybug-and-cat-noir",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/miraculous-tales-of-ladybug-and-cat-noir",
+    "article_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
     "content_type": "platform_release",
-    "published_at": "2015-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "published_at": "2005-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Andor",
@@ -496,7 +464,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2022-01-01",
-    "overview": "Top 10 trending series on Disney Plus. In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
+    "overview": "Top 9 trending series on Disney Plus. In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
     "genres": [
       "Action",
       "Drama",
@@ -510,12 +478,39 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/andor",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/andor",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "Agatha All Along",
+    "year": 2024,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2024-01-01",
+    "overview": "Top 10 trending series on Disney Plus. Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/321682628/s592/agatha-house-of-harkness.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/321682628/s592/agatha-house-of-harkness.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/agatha-house-of-harkness",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/agatha-house-of-harkness",
+    "content_type": "platform_release",
+    "published_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   }
 ]

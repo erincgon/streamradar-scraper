@@ -1,36 +1,11 @@
 [
   {
-    "title": "You Can See Everything",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 1 trending movie on Prime Video. Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "genres": [
-      "Comedy",
-      "Crime",
-      "Documentary"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/357560466/s592/you-can-see-everything.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/357560466/s592/you-can-see-everything.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
     "title": "The Odyssey",
     "year": 2026,
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 2 trending movie on Prime Video. Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "overview": "Top 1 trending movie on Prime Video. Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "genres": [
       "Action",
       "Drama",
@@ -41,13 +16,88 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-odyssey-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-odyssey-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "Wildwood",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 2 trending movie on Prime Video. A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition.",
+    "genres": [
+      "Action",
+      "Animation",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/wildwood",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/wildwood",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "You Can See Everything",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 3 trending movie on Prime Video. Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Documentary"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/357560466/s592/you-can-see-everything.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/357560466/s592/you-can-see-everything.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "The Debut",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 4 trending movie on Prime Video. When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Music"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/356880686/s592/the-debut-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356880686/s592/the-debut-2026.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/the-debut-2026",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/the-debut-2026",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "LA BOLA NEGRA",
@@ -55,7 +105,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 3 trending movie on Prime Video. The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+    "overview": "Top 5 trending movie on Prime Video. The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
     "genres": [
       "Drama",
       "History",
@@ -67,89 +117,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/la-bola-negra",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/la-bola-negra",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "Wildwood",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 4 trending movie on Prime Video. A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition.",
-    "genres": [
-      "Action",
-      "Animation",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/wildwood",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/wildwood",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "The Dog Stars",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 5 trending movie on Prime Video. After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
-    "genres": [
-      "Action",
-      "Drama",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/346657270/s592/the-dog-stars.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/346657270/s592/the-dog-stars.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-dog-stars",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-dog-stars",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "The Debut",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 6 trending movie on Prime Video. When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Music"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/356880686/s592/the-debut-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/356880686/s592/the-debut-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-debut-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-debut-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "The Invite",
@@ -157,7 +131,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 7 trending movie on Prime Video. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+    "overview": "Top 6 trending movie on Prime Video. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
     "genres": [
       "Comedy",
       "Drama",
@@ -168,13 +142,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "The Holiday",
+    "year": 2006,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2006-01-01",
+    "overview": "Top 7 trending movie on Prime Video. Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+    "genres": [
+      "Comedy",
+      "European",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/323374335/s592/the-holiday.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/323374335/s592/the-holiday.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/the-holiday",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/the-holiday",
+    "content_type": "platform_release",
+    "published_at": "2006-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Digger",
@@ -192,37 +191,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/digger-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/digger-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "Possible Love",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 9 trending movie on Prime Video. Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/347600686/s592/possible-love.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/347600686/s592/possible-love.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/possible-love",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/possible-love",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Resident Evil",
@@ -230,9 +205,8 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 10 trending movie on Prime Video. Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
+    "overview": "Top 9 trending movie on Prime Video. Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
     "genres": [
-      "Action",
       "Horror",
       "Sci-Fi"
     ],
@@ -241,13 +215,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/resident-evil-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/resident-evil-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "Home Alone",
+    "year": 1990,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "1990-01-01",
+    "overview": "Top 10 trending movie on Prime Video. Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/263107555/s592/home-alone.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/263107555/s592/home-alone.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/home-alone",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/home-alone",
+    "content_type": "platform_release",
+    "published_at": "1990-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -267,13 +265,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Percy Jackson and the Olympians",
@@ -284,6 +282,7 @@
     "overview": "Top 2 trending series on Prime Video. Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
     "genres": [
       "Action",
+      "Drama",
       "Family",
       "Fantasy",
       "Sci-Fi"
@@ -293,38 +292,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/percy-jackson-and-the-olympians",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/percy-jackson-and-the-olympians",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "Pride and Prejudice",
-    "year": 2026,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 3 trending series on Prime Video. Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/357265023/s592/pride-and-prejudice-1.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/357265023/s592/pride-and-prejudice-1.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice-1",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice-1",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "FROM",
@@ -332,7 +306,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2022-01-01",
-    "overview": "Top 4 trending series on Prime Video. Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+    "overview": "Top 3 trending series on Prime Video. Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
     "genres": [
       "Drama",
       "Fantasy",
@@ -345,38 +319,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/from",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/from",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
-  },
-  {
-    "title": "Bad Monkey",
-    "year": 2024,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2024-01-01",
-    "overview": "Top 5 trending series on Prime Video. A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-    "genres": [
-      "Comedy",
-      "Crime",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/338524770/s592/bad-monkey.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/338524770/s592/bad-monkey.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/bad-monkey",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/bad-monkey",
-    "content_type": "platform_release",
-    "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "The Story of Film: An Odyssey",
@@ -384,7 +333,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2011-01-01",
-    "overview": "Top 6 trending series on Prime Video. A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
+    "overview": "Top 4 trending series on Prime Video. A worldwide guided tour of the greatest movies ever made and the story of international cinema through the history of cinematic innovation.",
     "genres": [
       "Documentary",
       "European",
@@ -395,13 +344,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
     "content_type": "platform_release",
     "published_at": "2011-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Nocturne",
@@ -409,7 +358,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 7 trending series on Prime Video. When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
+    "overview": "Top 5 trending series on Prime Video. When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
     "genres": [
       "Crime",
       "Drama",
@@ -420,13 +369,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/nocturne",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/nocturne",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Strike",
@@ -434,7 +383,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2017-01-01",
-    "overview": "Top 8 trending series on Prime Video. A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+    "overview": "Top 6 trending series on Prime Video. A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
     "genres": [
       "Crime",
       "Drama",
@@ -445,13 +394,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
     "content_type": "platform_release",
     "published_at": "2017-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "Bad Monkey",
+    "year": 2024,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "2024-01-01",
+    "overview": "Top 7 trending series on Prime Video. A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/338524770/s592/bad-monkey.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/338524770/s592/bad-monkey.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/bad-monkey",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/bad-monkey",
+    "content_type": "platform_release",
+    "published_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
     "title": "Crime in Progress",
@@ -459,7 +433,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 9 trending series on Prime Video. Follows investigations as they unfold in real time, told exclusively through raw body cam, dash cam and surveillance footage, capturing crimes as they happened. From the first 911 call to the final verdict, every angle, split-second decision and pulse-pounding confrontation captures the weight of responsibility as officers make instant, life-altering choices, giving an unparalleled, 360-degree view of each case.",
+    "overview": "Top 8 trending series on Prime Video. Follows investigations as they unfold in real time, told exclusively through raw body cam, dash cam and surveillance footage, capturing crimes as they happened. From the first 911 call to the final verdict, every angle, split-second decision and pulse-pounding confrontation captures the weight of responsibility as officers make instant, life-altering choices, giving an unparalleled, 360-degree view of each case.",
     "genres": [
       "Crime",
       "Documentary",
@@ -470,38 +444,59 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/crime-in-progress",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/crime-in-progress",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "updated_at": "2026-12-13T19:39:32Z"
   },
   {
-    "title": "Trinity",
-    "year": 2026,
+    "title": "The Gilded Age",
+    "year": 2022,
     "type": "series",
     "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 10 trending series on Prime Video. A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+    "release_date": "2022-01-01",
+    "overview": "Top 9 trending series on Prime Video. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
     "genres": [
-      "Crime",
-      "Drama",
-      "Thriller",
-      "War"
+      "Drama"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/356696020/s592/trinity-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/356696020/s592/trinity-2026.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/trinity-2026",
-    "scraped_at": "2026-12-12T20:18:42+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/trinity-2026",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
     "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-12T20:18:42Z"
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "year": 1995,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "1995-01-01",
+    "overview": "Top 10 trending series on Prime Video. Set in England in the early 19th century, Pride and Prejudice tells the story of Mr and Mrs Bennet's five unmarried daughters after the rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, have moved into their neighbourhood. While Bingley takes an immediate liking to the eldest Bennet daughter, Jane, Darcy has difficulty adapting to local society and repeatedly clashes with the second-eldest Bennet daughter, Elizabeth.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/252418184/s592/pride-and-prejudice.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/252418184/s592/pride-and-prejudice.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice",
+    "scraped_at": "2026-12-13T19:39:32+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice",
+    "content_type": "platform_release",
+    "published_at": "1995-01-01T00:00:00Z",
+    "updated_at": "2026-12-13T19:39:32Z"
   }
 ]
