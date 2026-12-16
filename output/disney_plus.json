@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
     "published_at": "1990-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "The Santa Clause",
@@ -41,39 +41,39 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-santa-clause",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-santa-clause",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
-    "title": "The Muppet Christmas Carol",
+    "title": "Home Alone 2: Lost in New York",
     "year": 1992,
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "1992-01-01",
-    "overview": "Top 3 trending movie on Disney Plus. 'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's...",
+    "overview": "Top 3 trending movie on Disney Plus. Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
     "genres": [
+      "Action",
       "Comedy",
-      "Drama",
-      "Family",
-      "Fantasy"
+      "Crime",
+      "Family"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
+    "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Jingle All the Way",
@@ -91,39 +91,39 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
     "content_type": "platform_release",
     "published_at": "1996-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
-    "title": "Home Alone 2: Lost in New York",
+    "title": "The Muppet Christmas Carol",
     "year": 1992,
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "1992-01-01",
-    "overview": "Top 5 trending movie on Disney Plus. Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+    "overview": "Top 5 trending movie on Disney Plus. 'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's...",
     "genres": [
-      "Action",
       "Comedy",
-      "Crime",
-      "Family"
+      "Drama",
+      "Family",
+      "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
+    "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Miracle on 34th Street",
@@ -143,13 +143,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
     "content_type": "platform_release",
     "published_at": "1947-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
+  },
+  {
+    "title": "The Fantastic 4: First Steps",
+    "year": 2025,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "2025-01-01",
+    "overview": "Top 7 trending movie on Disney Plus. Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
+    "content_type": "platform_release",
+    "published_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Spider-Man: Across the Spider-Verse",
@@ -157,7 +181,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2023-01-01",
-    "overview": "Top 7 trending movie on Disney Plus. After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+    "overview": "Top 8 trending movie on Disney Plus. After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
     "genres": [
       "Action",
       "Animation",
@@ -170,41 +194,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/spider-man-into-the-spider-verse-2",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/spider-man-into-the-spider-verse-2",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
-  },
-  {
-    "title": "A Christmas Carol",
-    "year": 2009,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "2009-01-01",
-    "overview": "Top 8 trending movie on Disney Plus. Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
-    "genres": [
-      "Animation",
-      "Comedy",
-      "Drama",
-      "European",
-      "Family",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/310495504/s592/a-christmas-carol-2009.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/310495504/s592/a-christmas-carol-2009.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/a-christmas-carol-2009",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/a-christmas-carol-2009",
-    "content_type": "platform_release",
-    "published_at": "2009-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Avengers Endgame: Encore",
@@ -222,37 +218,40 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/avengers-endgame-encore-2026",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/avengers-endgame-encore-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
-    "title": "The Fantastic 4: First Steps",
+    "title": "Thunderbolts*",
     "year": 2025,
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2025-01-01",
-    "overview": "Top 10 trending movie on Disney Plus. Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+    "overview": "Top 10 trending movie on Disney Plus. After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
     "genres": [
       "Action",
+      "Crime",
+      "Drama",
+      "Fantasy",
       "Sci-Fi"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/329366258/s592/thunderbolts.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/329366258/s592/thunderbolts.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/thunderbolts",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
+    "article_url": "https://www.justwatch.com/us/movie/thunderbolts",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -272,13 +271,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "VisionQuest",
@@ -297,37 +296,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
-  },
-  {
-    "title": "The Bear",
-    "year": 2022,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2022-01-01",
-    "overview": "Top 3 trending series on Disney Plus. A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/346903971/s592/the-bear.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/346903971/s592/the-bear.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "content_type": "platform_release",
-    "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Loki",
@@ -335,7 +310,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2021-01-01",
-    "overview": "Top 4 trending series on Disney Plus. The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+    "overview": "Top 3 trending series on Disney Plus. The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
     "genres": [
       "Action",
       "Drama",
@@ -347,13 +322,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/loki",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/loki",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "The Simpsons",
@@ -361,7 +336,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "1989-01-01",
-    "overview": "Top 5 trending series on Disney Plus. Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+    "overview": "Top 4 trending series on Disney Plus. Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
     "genres": [
       "Animation",
       "Comedy"
@@ -371,13 +346,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
+  },
+  {
+    "title": "The Bear",
+    "year": 2022,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2022-01-01",
+    "overview": "Top 5 trending series on Disney Plus. A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/346903971/s592/the-bear.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/346903971/s592/the-bear.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
+    "content_type": "platform_release",
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Pokémon",
@@ -400,13 +399,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/pokemon",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/pokemon",
     "content_type": "platform_release",
     "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "How I Met Your Mother",
@@ -425,37 +424,62 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
     "content_type": "platform_release",
     "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
-    "title": "Grey's Anatomy",
-    "year": 2005,
+    "title": "Desperate Housewives",
+    "year": 2004,
     "type": "series",
     "platform": "disney_plus",
-    "release_date": "2005-01-01",
-    "overview": "Top 8 trending series on Disney Plus. A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+    "release_date": "2004-01-01",
+    "overview": "Top 8 trending series on Disney Plus. Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
     "genres": [
+      "Comedy",
       "Drama",
       "Romance"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/242812769/s592/desperate-housewives.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/242812769/s592/desperate-housewives.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
+    "article_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
     "content_type": "platform_release",
-    "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "published_at": "2004-01-01T00:00:00Z",
+    "updated_at": "2026-12-16T00:51:56Z"
+  },
+  {
+    "title": "The Golden Girls",
+    "year": 1985,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "1985-01-01",
+    "overview": "Top 9 trending series on Disney Plus. Four Southern Florida seniors share a house, their dreams, and a whole lot of cheesecake. Bright, promiscuous, clueless and hilarious, these lovely, mismatched ladies form the perfect circle of friends.",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/335725337/s592/the-golden-girls.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/335725337/s592/the-golden-girls.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-golden-girls",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-golden-girls",
+    "content_type": "platform_release",
+    "published_at": "1985-01-01T00:00:00Z",
+    "updated_at": "2026-12-16T00:51:56Z"
   },
   {
     "title": "Agatha All Along",
@@ -463,7 +487,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2024-01-01",
-    "overview": "Top 9 trending series on Disney Plus. Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
+    "overview": "Top 10 trending series on Disney Plus. Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road.",
     "genres": [
       "Action",
       "Comedy",
@@ -476,36 +500,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/agatha-house-of-harkness",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
+    "scraped_at": "2026-12-16T00:51:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/agatha-house-of-harkness",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
-  },
-  {
-    "title": "Scrubs",
-    "year": 2001,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2001-01-01",
-    "overview": "Top 10 trending series on Disney Plus. In the unreal world of Sacred Heart Hospital, John \"J.D.\" Dorian learns the ways of medicine, friendship and life.",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/179234265/s592/scrubs.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/179234265/s592/scrubs.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/scrubs",
-    "scraped_at": "2026-12-14T21:53:18+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/scrubs",
-    "content_type": "platform_release",
-    "published_at": "2001-01-01T00:00:00Z",
-    "updated_at": "2026-12-14T21:53:18Z"
+    "updated_at": "2026-12-16T00:51:56Z"
   }
 ]
