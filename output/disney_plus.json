@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
     "published_at": "1990-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -34,21 +34,20 @@
       "Comedy",
       "Drama",
       "Family",
-      "Fantasy",
-      "Music"
+      "Fantasy"
     ],
     "poster_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
     "backdrop_image_url": "https://images.justwatch.com/poster/240241908/s592/the-muppet-christmas-carol.webp",
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "The Santa Clause",
@@ -68,13 +67,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-santa-clause",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-santa-clause",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "Home Alone 2: Lost in New York",
@@ -94,13 +93,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "Jingle All the Way",
@@ -119,13 +118,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
     "content_type": "platform_release",
     "published_at": "1996-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "Miracle on 34th Street",
@@ -145,37 +144,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
     "content_type": "platform_release",
     "published_at": "1947-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
-  },
-  {
-    "title": "The Fantastic 4: First Steps",
-    "year": 2025,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "2025-01-01",
-    "overview": "Top 7 trending movie on Disney Plus. Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
-    "genres": [
-      "Action",
-      "Sci-Fi"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
-    "content_type": "platform_release",
-    "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "Noelle",
@@ -183,7 +158,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2019-01-01",
-    "overview": "Top 8 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
+    "overview": "Top 7 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
     "genres": [
       "Comedy",
       "Family",
@@ -194,39 +169,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
     "content_type": "platform_release",
     "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
-    "title": "Cardboard Wars",
-    "year": 2026,
+    "title": "The Fantastic 4: First Steps",
+    "year": 2025,
     "type": "movie",
     "platform": "disney_plus",
-    "release_date": "2026-01-01",
-    "overview": "Top 9 trending movie on Disney Plus. Star Wars is remade by Zach Kings' friends and family out of cardboard.",
+    "release_date": "2025-01-01",
+    "overview": "Top 8 trending movie on Disney Plus. Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
     "genres": [
       "Action",
-      "Comedy",
-      "Fantasy",
       "Sci-Fi"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/354383668/s592/cardboard-wars.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354383668/s592/cardboard-wars.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/cardboard-wars",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
+    "scraped_at": "2026-12-18T10:53:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/cardboard-wars",
+    "article_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
     "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "published_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2026-12-18T10:53:56Z"
   },
   {
     "title": "Thunderbolts*",
@@ -234,7 +207,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2025-01-01",
-    "overview": "Top 10 trending movie on Disney Plus. After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+    "overview": "Top 9 trending movie on Disney Plus. After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
     "genres": [
       "Action",
       "Crime",
@@ -247,13 +220,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/thunderbolts",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/thunderbolts",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
+  },
+  {
+    "title": "The Nightmare Before Christmas",
+    "year": 1993,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "1993-01-01",
+    "overview": "Top 10 trending movie on Disney Plus. Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/115561076/s592/the-nightmare-before-christmas.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/115561076/s592/the-nightmare-before-christmas.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/the-nightmare-before-christmas",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/the-nightmare-before-christmas",
+    "content_type": "platform_release",
+    "published_at": "1993-01-01T00:00:00Z",
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -273,13 +271,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "VisionQuest",
@@ -298,13 +296,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "Loki",
@@ -324,13 +322,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/loki",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/loki",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "The Simpsons",
@@ -348,13 +346,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "The Bear",
@@ -372,13 +370,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
+  },
+  {
+    "title": "Will Trent",
+    "year": 2023,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2023-01-01",
+    "overview": "Top 6 trending series on Disney Plus. Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate.",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/339862142/s592/will-trent.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/339862142/s592/will-trent.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/will-trent",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/will-trent",
+    "content_type": "platform_release",
+    "published_at": "2023-01-01T00:00:00Z",
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "How I Met Your Mother",
@@ -386,7 +408,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2005-01-01",
-    "overview": "Top 6 trending series on Disney Plus. A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
+    "overview": "Top 7 trending series on Disney Plus. A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
     "genres": [
       "Comedy",
       "Drama",
@@ -397,62 +419,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/how-i-met-your-mother",
     "content_type": "platform_release",
     "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
-  },
-  {
-    "title": "Will Trent",
-    "year": 2023,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2023-01-01",
-    "overview": "Top 7 trending series on Disney Plus. Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate.",
-    "genres": [
-      "Crime",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/339862142/s592/will-trent.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/339862142/s592/will-trent.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/will-trent",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/will-trent",
-    "content_type": "platform_release",
-    "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
-  },
-  {
-    "title": "Desperate Housewives",
-    "year": 2004,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2004-01-01",
-    "overview": "Top 8 trending series on Disney Plus. Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/242812769/s592/desperate-housewives.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/242812769/s592/desperate-housewives.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
-    "content_type": "platform_release",
-    "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
     "title": "Malcolm in the Middle",
@@ -460,7 +433,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2000-01-01",
-    "overview": "Top 9 trending series on Disney Plus. A gifted young teen tries to survive life with his dimwitted, dysfunctional family.",
+    "overview": "Top 8 trending series on Disney Plus. A gifted young teen tries to survive life with his dimwitted, dysfunctional family.",
     "genres": [
       "Comedy",
       "Drama",
@@ -471,41 +444,63 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/malcolm-in-the-middle",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/malcolm-in-the-middle",
     "content_type": "platform_release",
     "published_at": "2000-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "updated_at": "2026-12-18T10:53:57Z"
   },
   {
-    "title": "Pokémon",
-    "year": 1997,
+    "title": "Desperate Housewives",
+    "year": 2004,
     "type": "series",
     "platform": "disney_plus",
-    "release_date": "1997-01-01",
-    "overview": "Top 10 trending series on Disney Plus. Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
+    "release_date": "2004-01-01",
+    "overview": "Top 9 trending series on Disney Plus. Looking down on her friends and family isn't a way of life for Mary Alice Young... it's a way of death. One day, in her perfect house, in the loveliest of suburbs, Mary Alice ended it all. Now she's taking us into the lives of her family, friends and neighbors, commenting from her elevated P.O.V.",
     "genres": [
-      "Action",
-      "Animation",
       "Comedy",
       "Drama",
-      "Family",
-      "Fantasy",
-      "Sci-Fi"
+      "Romance"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/245378575/s592/pokemon.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/245378575/s592/pokemon.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/242812769/s592/desperate-housewives.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/242812769/s592/desperate-housewives.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/pokemon",
-    "scraped_at": "2026-12-17T11:22:43+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/pokemon",
+    "article_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
     "content_type": "platform_release",
-    "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-17T11:22:43Z"
+    "published_at": "2004-01-01T00:00:00Z",
+    "updated_at": "2026-12-18T10:53:57Z"
+  },
+  {
+    "title": "9-1-1",
+    "year": 2018,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2018-01-01",
+    "overview": "Top 10 trending series on Disney Plus. Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives.",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/313477940/s592/9-1-1.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/313477940/s592/9-1-1.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/9-1-1",
+    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/9-1-1",
+    "content_type": "platform_release",
+    "published_at": "2018-01-01T00:00:00Z",
+    "updated_at": "2026-12-18T10:53:57Z"
   }
 ]
