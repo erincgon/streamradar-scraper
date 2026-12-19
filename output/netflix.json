@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/bad-day-2026",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/bad-day-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Dr. Seuss' The Grinch",
@@ -43,13 +43,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-grinch",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-grinch",
     "content_type": "platform_release",
     "published_at": "2018-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "In a Holidaze",
@@ -60,6 +60,7 @@
     "overview": "Netflix Global Top 3 movie. Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": [
       "Comedy",
+      "Fantasy",
       "Romance"
     ],
     "poster_image_url": "https://images.justwatch.com/poster/358547209/s592/in-a-holidaze.webp",
@@ -67,13 +68,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/in-a-holidaze",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/in-a-holidaze",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Steps",
@@ -94,13 +95,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/steps-1",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/steps-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Nobody",
@@ -120,13 +121,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/nobody-2021",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/nobody-2021",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Gifted",
@@ -144,13 +145,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/gifted-2017",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/gifted-2017",
     "content_type": "platform_release",
     "published_at": "2017-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Guarding Stars",
@@ -169,13 +170,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-bodyguard-2026",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-bodyguard-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Shrek",
@@ -197,13 +198,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/shrek",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/shrek",
     "content_type": "platform_release",
     "published_at": "2001-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "The Peanuts Movie",
@@ -223,13 +224,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/peanuts",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/peanuts",
     "content_type": "platform_release",
     "published_at": "2015-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "The Super Mario Galaxy Movie",
@@ -239,6 +240,7 @@
     "release_date": "2026-01-01",
     "overview": "Netflix Global Top 10 movie. Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade.",
     "genres": [
+      "Action",
       "Animation",
       "Comedy",
       "Family",
@@ -250,13 +252,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-super-mario-galaxy-movie",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-super-mario-galaxy-movie",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Trinity",
@@ -276,13 +278,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/trinity-2026",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/trinity-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Pride and Prejudice",
@@ -300,13 +302,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice",
     "content_type": "platform_release",
     "published_at": "1995-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "The Murder of JonBenét Ramsey",
@@ -325,13 +327,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-murder-of-jonbenet-ramsey",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-murder-of-jonbenet-ramsey",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "The Hunting Wives",
@@ -349,13 +351,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-hunting-wives",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-hunting-wives",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Selling Sunset",
@@ -372,13 +374,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/selling-sunset",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/selling-sunset",
     "content_type": "platform_release",
     "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
@@ -396,13 +398,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/gabbys-dollhouse-makers-and-bakers",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/gabbys-dollhouse-makers-and-bakers",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "The Body",
@@ -421,13 +423,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-body-2026",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-body-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "Raw: 2026 - December 7, 2026",
@@ -447,13 +449,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/gto-2026",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/gto-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   },
   {
     "title": "From",
@@ -474,12 +476,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/from",
-    "scraped_at": "2026-12-18T10:53:57+00:00",
+    "scraped_at": "2026-12-19T10:25:13+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/from",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-18T10:53:57Z"
+    "updated_at": "2026-12-19T10:25:13Z"
   }
 ]
