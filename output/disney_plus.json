@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
     "published_at": "1990-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -41,13 +41,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "The Santa Clause",
@@ -67,13 +67,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-santa-clause",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-santa-clause",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Jingle All the Way",
@@ -92,13 +92,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
     "content_type": "platform_release",
     "published_at": "1996-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Home Alone 2: Lost in New York",
@@ -118,38 +118,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
-  },
-  {
-    "title": "Noelle",
-    "year": 2019,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "2019-01-01",
-    "overview": "Top 6 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
-    "genres": [
-      "Comedy",
-      "Family",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
-    "content_type": "platform_release",
-    "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Miracle on 34th Street",
@@ -157,7 +132,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "1947-01-01",
-    "overview": "Top 7 trending movie on Disney Plus. Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
+    "overview": "Top 6 trending movie on Disney Plus. Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity.",
     "genres": [
       "Comedy",
       "Drama",
@@ -169,13 +144,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
     "content_type": "platform_release",
     "published_at": "1947-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
+  },
+  {
+    "title": "Noelle",
+    "year": 2019,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "2019-01-01",
+    "overview": "Top 7 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "content_type": "platform_release",
+    "published_at": "2019-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "The Fantastic 4: First Steps",
@@ -193,13 +193,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Thunderbolts*",
@@ -220,13 +220,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/thunderbolts",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/thunderbolts",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
@@ -245,13 +245,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe-2005",
     "content_type": "platform_release",
     "published_at": "2005-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "VisionQuest",
@@ -270,13 +270,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Loki",
@@ -296,13 +296,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/loki",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/loki",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "The Simpsons",
@@ -320,13 +320,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "The Bear",
@@ -344,13 +344,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Will Trent",
@@ -360,6 +360,7 @@
     "release_date": "2023-01-01",
     "overview": "Top 5 trending series on Disney Plus. Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate.",
     "genres": [
+      "Comedy",
       "Crime",
       "Drama"
     ],
@@ -368,13 +369,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/will-trent",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/will-trent",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Malcolm in the Middle",
@@ -393,13 +394,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/malcolm-in-the-middle",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/malcolm-in-the-middle",
     "content_type": "platform_release",
     "published_at": "2000-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Desperate Housewives",
@@ -418,13 +419,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
     "content_type": "platform_release",
     "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "9-1-1",
@@ -444,13 +445,40 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/9-1-1",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/9-1-1",
     "content_type": "platform_release",
     "published_at": "2018-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
+  },
+  {
+    "title": "Wonder Man",
+    "year": 2026,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2026-01-01",
+    "overview": "Top 9 trending series on Disney Plus. Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles.",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/340676641/s592/wonder-man-0.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/340676641/s592/wonder-man-0.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/wonder-man-0",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/wonder-man-0",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:57Z"
   },
   {
     "title": "Over the Garden Wall",
@@ -458,7 +486,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2014-01-01",
-    "overview": "Top 9 trending series on Disney Plus. Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
+    "overview": "Top 10 trending series on Disney Plus. Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood.",
     "genres": [
       "Animation",
       "Comedy",
@@ -475,36 +503,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/over-the-garden-wall",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
+    "scraped_at": "2026-12-20T10:30:57+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/over-the-garden-wall",
     "content_type": "platform_release",
     "published_at": "2014-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
-  },
-  {
-    "title": "The Golden Girls",
-    "year": 1985,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "1985-01-01",
-    "overview": "Top 10 trending series on Disney Plus. Four Southern Florida seniors share a house, their dreams, and a whole lot of cheesecake. Bright, promiscuous, clueless and hilarious, these lovely, mismatched ladies form the perfect circle of friends.",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/335725337/s592/the-golden-girls.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/335725337/s592/the-golden-girls.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-golden-girls",
-    "scraped_at": "2026-12-19T10:25:12+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-golden-girls",
-    "content_type": "platform_release",
-    "published_at": "1985-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:12Z"
+    "updated_at": "2026-12-20T10:30:57Z"
   }
 ]

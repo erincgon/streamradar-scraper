@@ -16,13 +16,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-2021",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-2021",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
+  },
+  {
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2024-01-01",
+    "overview": "Top 2 trending movie on Hbo Max. Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/312362420/s592/dune-part-two-2023.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/312362420/s592/dune-part-two-2023.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
+    "content_type": "platform_release",
+    "published_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "Elf",
@@ -30,7 +55,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2003-01-01",
-    "overview": "Top 2 trending movie on Hbo Max. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+    "overview": "Top 3 trending movie on Hbo Max. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
     "genres": [
       "Comedy",
       "Family",
@@ -42,38 +67,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/elf",
     "content_type": "platform_release",
     "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
-  },
-  {
-    "title": "Dune: Part Two",
-    "year": 2024,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2024-01-01",
-    "overview": "Top 3 trending movie on Hbo Max. Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-    "genres": [
-      "Action",
-      "Drama",
-      "Sci-Fi"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/312362420/s592/dune-part-two-2023.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/312362420/s592/dune-part-two-2023.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
-    "content_type": "platform_release",
-    "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "National Lampoon's Christmas Vacation",
@@ -91,13 +91,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "The Polar Express",
@@ -117,13 +117,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-polar-express",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-polar-express",
     "content_type": "platform_release",
     "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "A Christmas Story",
@@ -143,38 +143,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
     "content_type": "platform_release",
     "published_at": "1983-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
-  },
-  {
-    "title": "Practical Magic 2",
-    "year": 2026,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 7 trending movie on Hbo Max. The Owens sisters must confront the dark curse that threatens to unravel their family once and for all.",
-    "genres": [
-      "Comedy",
-      "Fantasy",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/354889114/s592/practical-magic-2.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354889114/s592/practical-magic-2.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/practical-magic-2",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/practical-magic-2",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "The Shop Around the Corner",
@@ -182,7 +157,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "1940-01-01",
-    "overview": "Top 8 trending movie on Hbo Max. Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+    "overview": "Top 7 trending movie on Hbo Max. Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
     "genres": [
       "Comedy",
       "Drama",
@@ -193,13 +168,62 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-shop-around-the-corner",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-shop-around-the-corner",
     "content_type": "platform_release",
     "published_at": "1940-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
+  },
+  {
+    "title": "Gremlins",
+    "year": 1984,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "1984-01-01",
+    "overview": "Top 8 trending movie on Hbo Max. A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/307656020/s592/gremlins-1.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/307656020/s592/gremlins-1.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/gremlins-1",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/gremlins-1",
+    "content_type": "platform_release",
+    "published_at": "1984-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
+  },
+  {
+    "title": "Christmas with the Kranks",
+    "year": 2004,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2004-01-01",
+    "overview": "Top 9 trending movie on Hbo Max. When their only daughter Blair leaves the family nest, Luther and Nora Krank decide to book an island cruise to beat the yuletide blues and just skip the holidays. But their decision to boycott tradition has the whole neighborhood in an uproar, and when Blair calls on Christmas Eve to announce a surprise visit with her new fiancée, the Kranks have just twelve hours to perform a miracle and pull themselves and their neighbors together to throw the best...",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/93535333/s592/christmas-with-the-kranks.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/93535333/s592/christmas-with-the-kranks.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
+    "content_type": "platform_release",
+    "published_at": "2004-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "Four Christmases",
@@ -207,7 +231,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2008-01-01",
-    "overview": "Top 9 trending movie on Hbo Max. Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds.",
+    "overview": "Top 10 trending movie on Hbo Max. Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds.",
     "genres": [
       "Comedy",
       "Drama",
@@ -219,38 +243,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/four-christmases",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/four-christmases",
     "content_type": "platform_release",
     "published_at": "2008-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
-  },
-  {
-    "title": "The Invite",
-    "year": 2026,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 10 trending movie on Hbo Max. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "The Gilded Age",
@@ -267,13 +266,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "Strike",
@@ -292,36 +291,61 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
     "content_type": "platform_release",
     "published_at": "2017-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
-    "title": "Abbott Elementary",
-    "year": 2021,
+    "title": "The Pitt",
+    "year": 2025,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2021-01-01",
-    "overview": "Top 3 trending series on Hbo Max. In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
+    "release_date": "2025-01-01",
+    "overview": "Top 3 trending series on Hbo Max. The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "genres": [
-      "Comedy"
+      "Drama"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/337910033/s592/abbott-elementary.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/337910033/s592/abbott-elementary.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/326276773/s592/the-pitt.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/326276773/s592/the-pitt.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/abbott-elementary",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/abbott-elementary",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
     "content_type": "platform_release",
-    "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "published_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
+  },
+  {
+    "title": "Years and Years",
+    "year": 2019,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2019-01-01",
+    "overview": "Top 4 trending series on Hbo Max. As Britain is rocked by unstable political, economic and technological advances, members of the Lyons family converge on one crucial night in 2019. Over the next 15 years, the twists and turns of their everyday lives are explored as we find out if this ordinary family could change the world.",
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "War"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/183643647/s592/years-and-years.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/183643647/s592/years-and-years.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/years-and-years",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/years-and-years",
+    "content_type": "platform_release",
+    "published_at": "2019-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "Friends",
@@ -329,7 +353,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "1994-01-01",
-    "overview": "Top 4 trending series on Hbo Max. The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+    "overview": "Top 5 trending series on Hbo Max. The personal and professional lives of six friends living in the Manhattan borough of New York City.",
     "genres": [
       "Comedy",
       "Romance"
@@ -339,83 +363,36 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/friends",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/friends",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
-    "title": "Industry",
-    "year": 2020,
+    "title": "Abbott Elementary",
+    "year": 2021,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2020-01-01",
-    "overview": "Top 5 trending series on Hbo Max. Young bankers and traders make their way in the financial world in the aftermath of the 2008 collapse.",
-    "genres": [
-      "Drama",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/228420776/s592/industry.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/228420776/s592/industry.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/industry",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/industry",
-    "content_type": "platform_release",
-    "published_at": "2020-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
-  },
-  {
-    "title": "Georgie & Mandy's First Marriage",
-    "year": 2024,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2024-01-01",
-    "overview": "Top 6 trending series on Hbo Max. Georgie and Mandy raise their young family in Texas while navigating the challenges of adulthood, parenting, and marriage.",
+    "release_date": "2021-01-01",
+    "overview": "Top 6 trending series on Hbo Max. In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
     "genres": [
       "Comedy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/321593477/s592/georgie-and-mandys-first-marriage.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/321593477/s592/georgie-and-mandys-first-marriage.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/337910033/s592/abbott-elementary.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/337910033/s592/abbott-elementary.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/georgie-and-mandys-first-marriage",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/abbott-elementary",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/georgie-and-mandys-first-marriage",
+    "article_url": "https://www.justwatch.com/us/tv-show/abbott-elementary",
     "content_type": "platform_release",
-    "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
-  },
-  {
-    "title": "Mad Men",
-    "year": 2007,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2007-01-01",
-    "overview": "Top 7 trending series on Hbo Max. A drama about one of New York's most prestigious ad agencies at the beginning of the 1960s, focusing on one of the firm's most mysterious but extremely talented ad executives, Donald Draper.",
-    "genres": [
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/176952716/s592/mad-men.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/176952716/s592/mad-men.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/mad-men",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/mad-men",
-    "content_type": "platform_release",
-    "published_at": "2007-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "published_at": "2021-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "Lanterns",
@@ -423,7 +400,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 8 trending series on Hbo Max. Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
+    "overview": "Top 7 trending series on Hbo Max. Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
     "genres": [
       "Action",
       "Crime",
@@ -436,38 +413,61 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/lanterns",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/lanterns",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
-    "title": "Years and Years",
-    "year": 2019,
+    "title": "Industry",
+    "year": 2020,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2019-01-01",
-    "overview": "Top 9 trending series on Hbo Max. As Britain is rocked by unstable political, economic and technological advances, members of the Lyons family converge on one crucial night in 2019. Over the next 15 years, the twists and turns of their everyday lives are explored as we find out if this ordinary family could change the world.",
+    "release_date": "2020-01-01",
+    "overview": "Top 8 trending series on Hbo Max. Young bankers and traders make their way in the financial world in the aftermath of the 2008 collapse.",
     "genres": [
       "Drama",
-      "Sci-Fi",
-      "War"
+      "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/183643647/s592/years-and-years.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/183643647/s592/years-and-years.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/228420776/s592/industry.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/228420776/s592/industry.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/years-and-years",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/industry",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/years-and-years",
+    "article_url": "https://www.justwatch.com/us/tv-show/industry",
     "content_type": "platform_release",
-    "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "published_at": "2020-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
+  },
+  {
+    "title": "The Big Bang Theory",
+    "year": 2007,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2007-01-01",
+    "overview": "Top 9 trending series on Hbo Max. Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/86201639/s592/the-big-bang-theory.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/86201639/s592/the-big-bang-theory.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-big-bang-theory",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-big-bang-theory",
+    "content_type": "platform_release",
+    "published_at": "2007-01-01T00:00:00Z",
+    "updated_at": "2026-12-20T10:30:56Z"
   },
   {
     "title": "Game of Thrones",
@@ -487,12 +487,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/game-of-thrones",
-    "scraped_at": "2026-12-19T10:25:11+00:00",
+    "scraped_at": "2026-12-20T10:30:56+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/game-of-thrones",
     "content_type": "platform_release",
     "published_at": "2011-01-01T00:00:00Z",
-    "updated_at": "2026-12-19T10:25:11Z"
+    "updated_at": "2026-12-20T10:30:56Z"
   }
 ]
