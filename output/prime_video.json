@@ -16,13 +16,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-2021",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-2021",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Avengers: Doomsday",
@@ -41,13 +41,39 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/avengers-the-kang-dynasty",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/avengers-the-kang-dynasty",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
+  },
+  {
+    "title": "I Play Rocky",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 3 trending movie on Prime Video. A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "History",
+      "Sport"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/354527580/s592/i-play-rocky.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/354527580/s592/i-play-rocky.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/i-play-rocky",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/i-play-rocky",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "You Can See Everything",
@@ -55,7 +81,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 3 trending movie on Prime Video. Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "overview": "Top 4 trending movie on Prime Video. Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "genres": [
       "Comedy",
       "Crime",
@@ -66,13 +92,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Dune: Part Two",
@@ -80,7 +106,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2024-01-01",
-    "overview": "Top 4 trending movie on Prime Video. Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+    "overview": "Top 5 trending movie on Prime Video. Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
     "genres": [
       "Action",
       "Drama",
@@ -91,63 +117,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
-    "title": "I Play Rocky",
+    "title": "Paper Tiger",
     "year": 2026,
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 5 trending movie on Prime Video. A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds.",
+    "overview": "Top 6 trending movie on Prime Video. Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
     "genres": [
-      "Comedy",
+      "Crime",
       "Drama",
-      "Sport"
+      "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/354527580/s592/i-play-rocky.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354527580/s592/i-play-rocky.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/350868216/s592/paper-tiger-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/350868216/s592/paper-tiger-2026.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/i-play-rocky",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/paper-tiger-2026",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/i-play-rocky",
+    "article_url": "https://www.justwatch.com/us/movie/paper-tiger-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
-  },
-  {
-    "title": "How the Grinch Stole Christmas",
-    "year": 2000,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2000-01-01",
-    "overview": "Top 6 trending movie on Prime Video. The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-    "genres": [
-      "Comedy",
-      "Family",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/215523604/s592/how-the-grinch-stole-christmas.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/215523604/s592/how-the-grinch-stole-christmas.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/how-the-grinch-stole-christmas",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/how-the-grinch-stole-christmas",
-    "content_type": "platform_release",
-    "published_at": "2000-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Spider-Man: Brand New Day",
@@ -166,13 +167,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/spider-man-brand-new-day",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/spider-man-brand-new-day",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
+  },
+  {
+    "title": "How the Grinch Stole Christmas",
+    "year": 2000,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2000-01-01",
+    "overview": "Top 8 trending movie on Prime Video. The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+    "genres": [
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/215523604/s592/how-the-grinch-stole-christmas.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/215523604/s592/how-the-grinch-stole-christmas.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/how-the-grinch-stole-christmas",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/how-the-grinch-stole-christmas",
+    "content_type": "platform_release",
+    "published_at": "2000-01-01T00:00:00Z",
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Elf",
@@ -180,7 +206,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2003-01-01",
-    "overview": "Top 8 trending movie on Prime Video. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+    "overview": "Top 9 trending movie on Prime Video. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
     "genres": [
       "Comedy",
       "Family",
@@ -192,63 +218,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/elf",
     "content_type": "platform_release",
     "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
-    "title": "Paper Tiger",
-    "year": 2026,
+    "title": "Home Alone",
+    "year": 1990,
     "type": "movie",
     "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 9 trending movie on Prime Video. Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/350868216/s592/paper-tiger-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/350868216/s592/paper-tiger-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/paper-tiger-2026",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/paper-tiger-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
-  },
-  {
-    "title": "The Holiday",
-    "year": 2006,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2006-01-01",
-    "overview": "Top 10 trending movie on Prime Video. Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+    "release_date": "1990-01-01",
+    "overview": "Top 10 trending movie on Prime Video. Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
     "genres": [
       "Comedy",
-      "European",
-      "Romance"
+      "Family"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/323374335/s592/the-holiday.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/323374335/s592/the-holiday.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/263107555/s592/home-alone.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/263107555/s592/home-alone.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-holiday",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/home-alone",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-holiday",
+    "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
-    "published_at": "2006-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "published_at": "1990-01-01T00:00:00Z",
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Percy Jackson and the Olympians",
@@ -269,13 +269,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/percy-jackson-and-the-olympians",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/percy-jackson-and-the-olympians",
     "content_type": "platform_release",
     "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "FROM",
@@ -296,13 +296,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/from",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/from",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
+  },
+  {
+    "title": "Unaccustomed Earth",
+    "year": 2026,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 3 trending series on Prime Video. In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+    "genres": [
+      "Drama",
+      "Family",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/359572934/s592/unaccustomed-earth.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/unaccustomed-earth",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/unaccustomed-earth",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -310,7 +335,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2021-01-01",
-    "overview": "Top 3 trending series on Prime Video. Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief.",
+    "overview": "Top 4 trending series on Prime Video. Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief.",
     "genres": [
       "Comedy",
       "Crime",
@@ -322,36 +347,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
-  },
-  {
-    "title": "TIMBERLAKE",
-    "year": 2026,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 4 trending series on Prime Video. After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
-    "genres": [
-      "Documentary"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/358230452/s592/timberlake.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/358230452/s592/timberlake.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/timberlake",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/timberlake",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "The Story of Film: An Odyssey",
@@ -370,38 +372,61 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
     "content_type": "platform_release",
     "published_at": "2011-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
-    "title": "Unaccustomed Earth",
+    "title": "TIMBERLAKE",
     "year": 2026,
     "type": "series",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 6 trending series on Prime Video. In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+    "overview": "Top 6 trending series on Prime Video. After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
     "genres": [
-      "Drama",
-      "Family",
-      "Romance"
+      "Documentary"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/354789546/s592/unaccustomed-earth.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354789546/s592/unaccustomed-earth.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/358230452/s592/timberlake.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/358230452/s592/timberlake.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/unaccustomed-earth",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/timberlake",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/unaccustomed-earth",
+    "article_url": "https://www.justwatch.com/us/tv-show/timberlake",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
+  },
+  {
+    "title": "Frisco King",
+    "year": 2026,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 7 trending series on Prime Video. New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/356301718/s592/frisco-king.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356301718/s592/frisco-king.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/frisco-king",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/frisco-king",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "Nocturne",
@@ -409,7 +434,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 7 trending series on Prime Video. When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
+    "overview": "Top 8 trending series on Prime Video. When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
     "genres": [
       "Crime",
       "Drama",
@@ -420,36 +445,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/nocturne",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/nocturne",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
-  },
-  {
-    "title": "The Gilded Age",
-    "year": 2022,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2022-01-01",
-    "overview": "Top 8 trending series on Prime Video. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-    "genres": [
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "content_type": "platform_release",
-    "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
     "title": "The Twelve",
@@ -468,38 +470,35 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-twelve-2022",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-twelve-2022",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "updated_at": "2026-12-21T12:30:36Z"
   },
   {
-    "title": "12 12 12",
-    "year": 2026,
+    "title": "The Gilded Age",
+    "year": 2022,
     "type": "series",
     "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 10 trending series on Prime Video. Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+    "release_date": "2022-01-01",
+    "overview": "Top 10 trending series on Prime Video. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
     "genres": [
-      "Action",
-      "Crime",
-      "Drama",
-      "Thriller"
+      "Drama"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/349873010/s592/12-12-12.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/349873010/s592/12-12-12.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/12-12-12",
-    "scraped_at": "2026-12-20T10:30:56+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "scraped_at": "2026-12-21T12:30:36+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/12-12-12",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
     "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-20T10:30:56Z"
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-12-21T12:30:36Z"
   }
 ]
