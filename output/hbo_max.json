@@ -16,13 +16,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-2021",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-2021",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Dune: Part Two",
@@ -41,13 +41,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/dune-part-two-2023",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Elf",
@@ -67,13 +67,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/elf",
     "content_type": "platform_release",
     "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "National Lampoon's Christmas Vacation",
@@ -91,13 +91,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
     "content_type": "platform_release",
     "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "The Polar Express",
@@ -107,7 +107,6 @@
     "release_date": "2004-01-01",
     "overview": "Top 5 trending movie on Hbo Max. When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
     "genres": [
-      "Action",
       "Animation",
       "Family",
       "Fantasy"
@@ -117,13 +116,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-polar-express",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-polar-express",
     "content_type": "platform_release",
     "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "A Christmas Story",
@@ -143,13 +142,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
     "content_type": "platform_release",
     "published_at": "1983-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "The Shop Around the Corner",
@@ -168,13 +167,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-shop-around-the-corner",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-shop-around-the-corner",
     "content_type": "platform_release",
     "published_at": "1940-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
+  },
+  {
+    "title": "Christmas with the Kranks",
+    "year": 2004,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2004-01-01",
+    "overview": "Top 8 trending movie on Hbo Max. When their only daughter Blair leaves the family nest, Luther and Nora Krank decide to book an island cruise to beat the yuletide blues and just skip the holidays. But their decision to boycott tradition has the whole neighborhood in an uproar, and when Blair calls on Christmas Eve to announce a surprise visit with her new fiancée, the Kranks have just twelve hours to perform a miracle and pull themselves and their neighbors together to throw the best...",
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/93535333/s592/christmas-with-the-kranks.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/93535333/s592/christmas-with-the-kranks.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
+    "content_type": "platform_release",
+    "published_at": "2004-01-01T00:00:00Z",
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Gremlins",
@@ -182,7 +205,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "1984-01-01",
-    "overview": "Top 8 trending movie on Hbo Max. A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
+    "overview": "Top 9 trending movie on Hbo Max. A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
     "genres": [
       "Comedy",
       "Fantasy",
@@ -193,63 +216,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/gremlins-1",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/gremlins-1",
     "content_type": "platform_release",
     "published_at": "1984-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
-    "title": "Christmas with the Kranks",
-    "year": 2004,
+    "title": "The Invite",
+    "year": 2026,
     "type": "movie",
     "platform": "hbo_max",
-    "release_date": "2004-01-01",
-    "overview": "Top 9 trending movie on Hbo Max. When their only daughter Blair leaves the family nest, Luther and Nora Krank decide to book an island cruise to beat the yuletide blues and just skip the holidays. But their decision to boycott tradition has the whole neighborhood in an uproar, and when Blair calls on Christmas Eve to announce a surprise visit with her new fiancée, the Kranks have just twelve hours to perform a miracle and pull themselves and their neighbors together to throw the best...",
+    "release_date": "2026-01-01",
+    "overview": "Top 10 trending movie on Hbo Max. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
     "genres": [
       "Comedy",
-      "Family"
+      "Drama"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/93535333/s592/christmas-with-the-kranks.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/93535333/s592/christmas-with-the-kranks.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/christmas-with-the-kranks",
+    "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
     "content_type": "platform_release",
-    "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
-  },
-  {
-    "title": "Four Christmases",
-    "year": 2008,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2008-01-01",
-    "overview": "Top 10 trending movie on Hbo Max. Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "European",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/176298421/s592/four-christmases.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/176298421/s592/four-christmases.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/four-christmases",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/four-christmases",
-    "content_type": "platform_release",
-    "published_at": "2008-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "The Gilded Age",
@@ -266,13 +263,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Strike",
@@ -291,13 +288,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/c-b-strike",
     "content_type": "platform_release",
     "published_at": "2017-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Cupertino",
@@ -314,13 +311,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/cupertino",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/cupertino",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "The Pitt",
@@ -337,13 +334,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Friends",
@@ -361,13 +358,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/friends",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/friends",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Years and Years",
@@ -386,13 +383,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/years-and-years",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/years-and-years",
     "content_type": "platform_release",
     "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "The Big Bang Theory",
@@ -410,37 +407,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-big-bang-theory",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-big-bang-theory",
     "content_type": "platform_release",
     "published_at": "2007-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
-    "title": "Industry",
-    "year": 2020,
+    "title": "True Detective",
+    "year": 2014,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2020-01-01",
-    "overview": "Top 8 trending series on Hbo Max. Young bankers and traders make their way in the financial world in the aftermath of the 2008 collapse.",
+    "release_date": "2014-01-01",
+    "overview": "Top 8 trending series on Hbo Max. An American anthology police detective series utilizing multiple timelines in which investigations seem to unearth personal and professional secrets of those involved, both within or outside the law.",
     "genres": [
+      "Crime",
       "Drama",
       "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/228420776/s592/industry.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/228420776/s592/industry.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/243933920/s592/true-detective.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/243933920/s592/true-detective.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/industry",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/true-detective",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/industry",
+    "article_url": "https://www.justwatch.com/us/tv-show/true-detective",
     "content_type": "platform_release",
-    "published_at": "2020-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "published_at": "2014-01-01T00:00:00Z",
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "South Park",
@@ -458,13 +456,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/south-park",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/south-park",
     "content_type": "platform_release",
     "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   },
   {
     "title": "Game of Thrones",
@@ -484,12 +482,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/game-of-thrones",
-    "scraped_at": "2026-12-21T12:30:35+00:00",
+    "scraped_at": "2026-12-22T12:20:42+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/game-of-thrones",
     "content_type": "platform_release",
     "published_at": "2011-01-01T00:00:00Z",
-    "updated_at": "2026-12-21T12:30:35Z"
+    "updated_at": "2026-12-22T12:20:42Z"
   }
 ]
