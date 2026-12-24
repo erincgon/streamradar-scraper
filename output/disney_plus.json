@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/home-alone",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/home-alone",
     "content_type": "platform_release",
     "published_at": "1990-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "The Muppet Christmas Carol",
@@ -42,13 +42,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-muppet-christmas-carol",
     "content_type": "platform_release",
     "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "The Santa Clause",
@@ -68,13 +68,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-santa-clause",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-santa-clause",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Miracle on 34th Street",
@@ -94,38 +94,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/miracle-on-34th-street",
     "content_type": "platform_release",
     "published_at": "1947-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
-  },
-  {
-    "title": "Home Alone 2: Lost in New York",
-    "year": 1992,
-    "type": "movie",
-    "platform": "disney_plus",
-    "release_date": "1992-01-01",
-    "overview": "Top 5 trending movie on Disney Plus. Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
-    "genres": [
-      "Comedy",
-      "Crime",
-      "Family"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
-    "content_type": "platform_release",
-    "published_at": "1992-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Jingle All the Way",
@@ -133,7 +108,7 @@
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "1996-01-01",
-    "overview": "Top 6 trending movie on Disney Plus. Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
+    "overview": "Top 5 trending movie on Disney Plus. Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure.",
     "genres": [
       "Action",
       "Comedy",
@@ -144,38 +119,63 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jingle-all-the-way-1",
     "content_type": "platform_release",
     "published_at": "1996-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
-    "title": "Noelle",
+    "title": "Home Alone 2: Lost in New York",
+    "year": 1992,
+    "type": "movie",
+    "platform": "disney_plus",
+    "release_date": "1992-01-01",
+    "overview": "Top 6 trending movie on Disney Plus. Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/162701171/s592/home-alone-2-lost-in-new-york.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/home-alone-2-lost-in-new-york",
+    "content_type": "platform_release",
+    "published_at": "1992-01-01T00:00:00Z",
+    "updated_at": "2026-12-24T12:01:24Z"
+  },
+  {
+    "title": "Jumanji: The Next Level",
     "year": 2019,
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2019-01-01",
-    "overview": "Top 7 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
+    "overview": "Top 7 trending movie on Disney Plus. As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game.",
     "genres": [
+      "Action",
       "Comedy",
-      "Family",
       "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/156608530/s592/jumanji-the-next-level.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/156608530/s592/jumanji-the-next-level.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/jumanji-the-next-level",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "article_url": "https://www.justwatch.com/us/movie/jumanji-the-next-level",
     "content_type": "platform_release",
     "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Jumanji: Welcome to the Jungle",
@@ -194,62 +194,63 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jumanji-welcome-to-the-jungle",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jumanji-welcome-to-the-jungle",
     "content_type": "platform_release",
     "published_at": "2017-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
-    "title": "Jumanji: The Next Level",
+    "title": "Noelle",
     "year": 2019,
     "type": "movie",
     "platform": "disney_plus",
     "release_date": "2019-01-01",
-    "overview": "Top 9 trending movie on Disney Plus. As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game.",
+    "overview": "Top 9 trending movie on Disney Plus. Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa.",
     "genres": [
-      "Action",
       "Comedy",
+      "Family",
       "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/156608530/s592/jumanji-the-next-level.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/156608530/s592/jumanji-the-next-level.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/146805598/s592/noelle-2019.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/jumanji-the-next-level",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/noelle-2019",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/jumanji-the-next-level",
+    "article_url": "https://www.justwatch.com/us/movie/noelle-2019",
     "content_type": "platform_release",
     "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
-    "title": "The Fantastic 4: First Steps",
-    "year": 2025,
+    "title": "The Nightmare Before Christmas",
+    "year": 1993,
     "type": "movie",
     "platform": "disney_plus",
-    "release_date": "2025-01-01",
-    "overview": "Top 10 trending movie on Disney Plus. Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+    "release_date": "1993-01-01",
+    "overview": "Top 10 trending movie on Disney Plus. Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
     "genres": [
-      "Action",
-      "Sci-Fi"
+      "Animation",
+      "Family",
+      "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/333106640/s592/the-fantastic-four-2023.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/115561076/s592/the-nightmare-before-christmas.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/115561076/s592/the-nightmare-before-christmas.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/the-nightmare-before-christmas",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-fantastic-four-2023",
+    "article_url": "https://www.justwatch.com/us/movie/the-nightmare-before-christmas",
     "content_type": "platform_release",
-    "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "published_at": "1993-01-01T00:00:00Z",
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "VisionQuest",
@@ -268,13 +269,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/visionquest-1",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Loki",
@@ -294,37 +295,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/loki",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/loki",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
-  },
-  {
-    "title": "The Simpsons",
-    "year": 1989,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "1989-01-01",
-    "overview": "Top 3 trending series on Disney Plus. Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-    "genres": [
-      "Animation",
-      "Comedy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/307635545/s592/the-simpsons.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/307635545/s592/the-simpsons.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
-    "content_type": "platform_release",
-    "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "The Bear",
@@ -332,7 +309,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2022-01-01",
-    "overview": "Top 4 trending series on Disney Plus. A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
+    "overview": "Top 3 trending series on Disney Plus. A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
     "genres": [
       "Comedy",
       "Drama"
@@ -342,38 +319,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-bear",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-bear",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
-    "title": "Bluey",
-    "year": 2018,
+    "title": "The Simpsons",
+    "year": 1989,
     "type": "series",
     "platform": "disney_plus",
-    "release_date": "2018-01-01",
-    "overview": "Top 5 trending series on Disney Plus. Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience.",
+    "release_date": "1989-01-01",
+    "overview": "Top 4 trending series on Disney Plus. Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
     "genres": [
       "Animation",
-      "Comedy",
-      "Family"
+      "Comedy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/185497966/s592/bluey.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/185497966/s592/bluey.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/307635545/s592/the-simpsons.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/307635545/s592/the-simpsons.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/bluey",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/bluey",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-simpsons",
     "content_type": "platform_release",
-    "published_at": "2018-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "published_at": "1989-01-01T00:00:00Z",
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Pokémon",
@@ -381,7 +357,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "1997-01-01",
-    "overview": "Top 6 trending series on Disney Plus. Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
+    "overview": "Top 5 trending series on Disney Plus. Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
     "genres": [
       "Action",
       "Animation",
@@ -396,13 +372,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/pokemon",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/pokemon",
     "content_type": "platform_release",
     "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
+  },
+  {
+    "title": "Bluey",
+    "year": 2018,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2018-01-01",
+    "overview": "Top 6 trending series on Disney Plus. Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience.",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/185497966/s592/bluey.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/185497966/s592/bluey.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/bluey",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/bluey",
+    "content_type": "platform_release",
+    "published_at": "2018-01-01T00:00:00Z",
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "9-1-1",
@@ -422,13 +423,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/9-1-1",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/9-1-1",
     "content_type": "platform_release",
     "published_at": "2018-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Desperate Housewives",
@@ -447,38 +448,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/desperate-housewives",
     "content_type": "platform_release",
     "published_at": "2004-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
-  },
-  {
-    "title": "Will Trent",
-    "year": 2023,
-    "type": "series",
-    "platform": "disney_plus",
-    "release_date": "2023-01-01",
-    "overview": "Top 9 trending series on Disney Plus. Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate.",
-    "genres": [
-      "Comedy",
-      "Crime",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/339862142/s592/will-trent.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/339862142/s592/will-trent.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/will-trent",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/will-trent",
-    "content_type": "platform_release",
-    "published_at": "2023-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
   },
   {
     "title": "Andor",
@@ -486,7 +462,7 @@
     "type": "series",
     "platform": "disney_plus",
     "release_date": "2022-01-01",
-    "overview": "Top 10 trending series on Disney Plus. In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
+    "overview": "Top 9 trending series on Disney Plus. In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
     "genres": [
       "Action",
       "Drama",
@@ -500,12 +476,36 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/andor",
-    "scraped_at": "2026-12-23T11:56:39+00:00",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/andor",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-23T11:56:39Z"
+    "updated_at": "2026-12-24T12:01:24Z"
+  },
+  {
+    "title": "Grey's Anatomy",
+    "year": 2005,
+    "type": "series",
+    "platform": "disney_plus",
+    "release_date": "2005-01-01",
+    "overview": "Top 10 trending series on Disney Plus. A drama centered on the personal and professional lives of five surgical interns and their supervisors.",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/316037080/s592/greys-anatomy.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
+    "scraped_at": "2026-12-24T12:01:24+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/greys-anatomy",
+    "content_type": "platform_release",
+    "published_at": "2005-01-01T00:00:00Z",
+    "updated_at": "2026-12-24T12:01:24Z"
   }
 ]
