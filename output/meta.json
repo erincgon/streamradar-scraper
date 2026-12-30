@@ -1,34 +1,34 @@
 {
-  "version": 151,
-  "updated_at": "2026-12-29T13:23:41Z",
+  "version": 152,
+  "updated_at": "2026-12-30T12:36:11Z",
   "feeds": {
     "hbo_max": {
-      "count": 1,
-      "hash": "3aecc94d5838892dd476167fca0933ca3a5fc62d8dfe64a26447f9aaf6056dca"
+      "count": 20,
+      "hash": "44c397bd64ad353c6b30c2209114aae8c54dfbf5c3d106da0d472733dc7aae37"
     },
     "disney_plus": {
-      "count": 1,
-      "hash": "b97bc0b8fa42a1edf4424dc743f01080a410528e92e702d7e07f9d6aaecb247e"
+      "count": 20,
+      "hash": "42269646a3a0a8ee1dab66dc080a43f5e45515695d051e3b0319286689e782bd"
     },
     "prime_video": {
-      "count": 1,
-      "hash": "a80b6c64ef202519bcbbc11c277575f6d4c93ac43cc9616586f219008e025a85"
+      "count": 20,
+      "hash": "2a5e93a2bcd7b621755983f28ae0768a6b4223eaf96695c77d152bb75daca645"
     },
     "netflix": {
-      "count": 19,
-      "hash": "385884882dc93ffb507b9f140e36658b6945dc409aef97cfda706de8d8166184"
+      "count": 20,
+      "hash": "8406624bb41fc79d5f7923454dfdbe7fbe026efa4e8b5d0fa169f9a5354fe9a6"
     },
     "trending": {
       "count": 2,
-      "hash": "158b64615458aa69934abb526d0b3abf40fe6af2359a7689f412697933fd1f10"
+      "hash": "e5c6b3fe9388a5dcaac52b0a87402304c4f46ab9434f5b8781e1d80aa53e9e65"
     },
     "upcoming": {
-      "count": 18,
-      "hash": "0c787bee1f4cb8affb5d334c708c585085d3c095222d03699f206db2ccb60fa6"
+      "count": 17,
+      "hash": "3ebb7f508f64ee8f33b2e2ec0b90e53dfeab2676d4ee2301a3f7fb179c8ed85f"
     },
     "cinema_releases": {
       "count": 17,
-      "hash": "05725c74f949b36f6ea08af1cf2a1a65d09f8efc2bec7504e7039d8b51d3721c"
+      "hash": "775624271d4407dcd298280cb4297d4acd32c29c292f828c47d818396d7df20a"
     }
   }
 }
