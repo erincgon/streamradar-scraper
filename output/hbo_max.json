@@ -1,37 +1,11 @@
 [
   {
-    "title": "Dirty Harry",
-    "year": 1971,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "1971-01-01",
-    "overview": "Top 1 trending movie on Hbo Max. When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
-    "genres": [
-      "Action",
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/175729548/s592/dirty-harry.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/175729548/s592/dirty-harry.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/dirty-harry",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/dirty-harry",
-    "content_type": "platform_release",
-    "published_at": "1971-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
-  },
-  {
     "title": "A Christmas Story",
     "year": 1983,
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "1983-01-01",
-    "overview": "Top 2 trending movie on Hbo Max. In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+    "overview": "Top 1 trending movie on Hbo Max. In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
     "genres": [
       "Comedy",
       "Drama",
@@ -43,37 +17,88 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/a-christmas-story-1983",
     "content_type": "platform_release",
     "published_at": "1983-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
-    "title": "National Lampoon's Christmas Vacation",
-    "year": 1989,
+    "title": "The Invite",
+    "year": 2026,
     "type": "movie",
     "platform": "hbo_max",
-    "release_date": "1989-01-01",
-    "overview": "Top 3 trending movie on Hbo Max. It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+    "release_date": "2026-01-01",
+    "overview": "Top 2 trending movie on Hbo Max. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
     "genres": [
       "Comedy",
-      "European"
+      "Drama"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/271349733/s592/national-lampoons-christmas-vacation.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/271349733/s592/national-lampoons-christmas-vacation.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
+    "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
     "content_type": "platform_release",
-    "published_at": "1989-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2001-01-01",
+    "overview": "Top 3 trending movie on Hbo Max. Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+    "genres": [
+      "Action",
+      "Family",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/87608067/s592/harry-potter-and-the-philosophers-stone.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/87608067/s592/harry-potter-and-the-philosophers-stone.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/harry-potter-and-the-philosophers-stone",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/harry-potter-and-the-philosophers-stone",
+    "content_type": "platform_release",
+    "published_at": "2001-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
+  },
+  {
+    "title": "Dirty Harry",
+    "year": 1971,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "1971-01-01",
+    "overview": "Top 4 trending movie on Hbo Max. When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/175729548/s592/dirty-harry.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/175729548/s592/dirty-harry.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/dirty-harry",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/dirty-harry",
+    "content_type": "platform_release",
+    "published_at": "1971-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Juror #2",
@@ -81,7 +106,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2024-01-01",
-    "overview": "Top 4 trending movie on Hbo Max. While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer.",
+    "overview": "Top 5 trending movie on Hbo Max. While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer.",
     "genres": [
       "Crime",
       "Drama",
@@ -92,39 +117,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/juror-2",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/juror-2",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
-    "title": "Elf",
-    "year": 2003,
+    "title": "National Lampoon's Christmas Vacation",
+    "year": 1989,
     "type": "movie",
     "platform": "hbo_max",
-    "release_date": "2003-01-01",
-    "overview": "Top 5 trending movie on Hbo Max. When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+    "release_date": "1989-01-01",
+    "overview": "Top 6 trending movie on Hbo Max. It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
     "genres": [
       "Comedy",
-      "Family",
-      "Fantasy",
-      "Romance"
+      "European"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/301531135/s592/elf.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/301531135/s592/elf.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/271349733/s592/national-lampoons-christmas-vacation.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/271349733/s592/national-lampoons-christmas-vacation.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/elf",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/elf",
+    "article_url": "https://www.justwatch.com/us/movie/national-lampoons-christmas-vacation",
     "content_type": "platform_release",
-    "published_at": "2003-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "published_at": "1989-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Onslaught",
@@ -132,7 +155,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 6 trending movie on Hbo Max. When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+    "overview": "Top 7 trending movie on Hbo Max. When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
     "genres": [
       "Action",
       "Horror",
@@ -144,62 +167,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/onslaught",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/onslaught",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
-  },
-  {
-    "title": "Harry Potter and the Philosopher's Stone",
-    "year": 2001,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2001-01-01",
-    "overview": "Top 7 trending movie on Hbo Max. Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
-    "genres": [
-      "Action",
-      "Family",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/87608067/s592/harry-potter-and-the-philosophers-stone.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/87608067/s592/harry-potter-and-the-philosophers-stone.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/harry-potter-and-the-philosophers-stone",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/harry-potter-and-the-philosophers-stone",
-    "content_type": "platform_release",
-    "published_at": "2001-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
-  },
-  {
-    "title": "The Invite",
-    "year": 2026,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 8 trending movie on Hbo Max. Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/346669746/s592/the-invite-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Backrooms",
@@ -207,7 +181,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 9 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
+    "overview": "Top 8 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
     "genres": [
       "Horror",
       "Sci-Fi",
@@ -218,13 +192,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/backrooms",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/backrooms",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "The Lighthouse",
@@ -232,7 +206,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2019-01-01",
-    "overview": "Top 10 trending movie on Hbo Max. Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
+    "overview": "Top 9 trending movie on Hbo Max. Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
     "genres": [
       "Drama",
       "Fantasy",
@@ -244,13 +218,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-lighthouse-2019",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-lighthouse-2019",
     "content_type": "platform_release",
     "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
+  },
+  {
+    "title": "The End of Oak Street",
+    "year": 2026,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2026-01-01",
+    "overview": "Top 10 trending movie on Hbo Max. After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/347475607/s592/flowervale-street.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/347475607/s592/flowervale-street.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/flowervale-street",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/flowervale-street",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Harry Potter",
@@ -271,36 +270,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
-  },
-  {
-    "title": "The Gilded Age",
-    "year": 2022,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2022-01-01",
-    "overview": "Top 2 trending series on Hbo Max. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
-    "genres": [
-      "Drama"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
-    "content_type": "platform_release",
-    "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "The Pitt",
@@ -308,7 +284,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2025-01-01",
-    "overview": "Top 3 trending series on Hbo Max. The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+    "overview": "Top 2 trending series on Hbo Max. The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "genres": [
       "Drama"
     ],
@@ -317,13 +293,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Cupertino",
@@ -331,7 +307,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 4 trending series on Hbo Max. A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+    "overview": "Top 3 trending series on Hbo Max. A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
     "genres": [
       "Drama"
     ],
@@ -340,13 +316,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/cupertino",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/cupertino",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Schitt's Creek",
@@ -354,7 +330,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2015-01-01",
-    "overview": "Top 5 trending series on Hbo Max. Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
+    "overview": "Top 4 trending series on Hbo Max. Formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, suddenly find themselves broke and forced to live in Schitt's Creek, a small depressing town they once bought as a joke.",
     "genres": [
       "Comedy"
     ],
@@ -363,13 +339,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/schitts-creek",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/schitts-creek",
     "content_type": "platform_release",
     "published_at": "2015-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Friends",
@@ -377,7 +353,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "1994-01-01",
-    "overview": "Top 6 trending series on Hbo Max. The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+    "overview": "Top 5 trending series on Hbo Max. The personal and professional lives of six friends living in the Manhattan borough of New York City.",
     "genres": [
       "Comedy",
       "Romance"
@@ -387,13 +363,36 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/friends",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/friends",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
+  },
+  {
+    "title": "Making Magic",
+    "year": 2019,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2019-01-01",
+    "overview": "Top 6 trending series on Hbo Max. A look behind the scenes into the making of the Australian natural history series, Magical Land of Oz.",
+    "genres": [
+      "Documentary"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/359977694/s592/making-magic.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/359977694/s592/making-magic.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/making-magic",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/making-magic",
+    "content_type": "platform_release",
+    "published_at": "2019-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
     "title": "Mad Men",
@@ -410,86 +409,86 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/mad-men",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/mad-men",
     "content_type": "platform_release",
     "published_at": "2007-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
-    "title": "Making Magic",
-    "year": 2019,
+    "title": "The Gilded Age",
+    "year": 2022,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2019-01-01",
-    "overview": "Top 8 trending series on Hbo Max. A look behind the scenes into the making of the Australian natural history series, Magical Land of Oz.",
+    "release_date": "2022-01-01",
+    "overview": "Top 8 trending series on Hbo Max. The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
     "genres": [
-      "Documentary"
+      "Drama"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/125685031/s592/making-magic.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/125685031/s592/making-magic.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/356995562/s592/the-gilded-age.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/making-magic",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/making-magic",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-gilded-age",
     "content_type": "platform_release",
-    "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
-    "title": "South Park",
-    "year": 1997,
+    "title": "The Wire",
+    "year": 2002,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "1997-01-01",
-    "overview": "Top 9 trending series on Hbo Max. Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
+    "release_date": "2002-01-01",
+    "overview": "Top 9 trending series on Hbo Max. Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
     "genres": [
-      "Animation",
-      "Comedy"
+      "Crime",
+      "Drama",
+      "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/138472468/s592/south-park.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/138472468/s592/south-park.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/176159366/s592/the-wire.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/176159366/s592/the-wire.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/south-park",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-wire",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/south-park",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-wire",
     "content_type": "platform_release",
-    "published_at": "1997-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "published_at": "2002-01-01T00:00:00Z",
+    "updated_at": "2026-12-31T12:49:33Z"
   },
   {
-    "title": "Lanterns",
+    "title": "A Knight of the Seven Kingdoms",
     "year": 2026,
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 10 trending series on Hbo Max. Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland.",
+    "overview": "Top 10 trending series on Hbo Max. A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends.",
     "genres": [
       "Action",
-      "Crime",
       "Drama",
-      "Sci-Fi",
-      "Thriller"
+      "Fantasy",
+      "Sci-Fi"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/347103107/s592/lanterns.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/347103107/s592/lanterns.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/321583251/s592/a-knight-of-the-seven-kingdoms-the-hedge-knight.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/321583251/s592/a-knight-of-the-seven-kingdoms-the-hedge-knight.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/lanterns",
-    "scraped_at": "2026-12-30T12:27:33+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/a-knight-of-the-seven-kingdoms-the-hedge-knight",
+    "scraped_at": "2026-12-31T12:49:33+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/lanterns",
+    "article_url": "https://www.justwatch.com/us/tv-show/a-knight-of-the-seven-kingdoms-the-hedge-knight",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-12-30T12:27:33Z"
+    "updated_at": "2026-12-31T12:49:33Z"
   }
 ]
