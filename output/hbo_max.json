@@ -15,13 +15,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-invite-2026",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-invite-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Harry Potter and the Philosopher's Stone",
@@ -40,13 +40,63 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/harry-potter-and-the-philosophers-stone",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/harry-potter-and-the-philosophers-stone",
     "content_type": "platform_release",
     "published_at": "2001-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
+  },
+  {
+    "title": "Backrooms",
+    "year": 2026,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2026-01-01",
+    "overview": "Top 3 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/backrooms",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/backrooms",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:45Z"
+  },
+  {
+    "title": "Dune",
+    "year": 2021,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2021-01-01",
+    "overview": "Top 4 trending movie on Hbo Max. Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/249473713/s592/dune-2021.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/249473713/s592/dune-2021.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/dune-2021",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/dune-2021",
+    "content_type": "platform_release",
+    "published_at": "2021-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Onslaught",
@@ -54,7 +104,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 3 trending movie on Hbo Max. When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+    "overview": "Top 5 trending movie on Hbo Max. When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
     "genres": [
       "Action",
       "Horror",
@@ -66,63 +116,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/onslaught",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/onslaught",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
-  },
-  {
-    "title": "Backrooms",
-    "year": 2026,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2026-01-01",
-    "overview": "Top 4 trending movie on Hbo Max. A strange doorway appears in the basement of a furniture showroom.",
-    "genres": [
-      "Horror",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/347350367/s592/backrooms.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/backrooms",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/backrooms",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
-  },
-  {
-    "title": "Juror #2",
-    "year": 2024,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "2024-01-01",
-    "overview": "Top 5 trending movie on Hbo Max. While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer.",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/322543479/s592/juror-2.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/322543479/s592/juror-2.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/juror-2",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/juror-2",
-    "content_type": "platform_release",
-    "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "The End of Oak Street",
@@ -141,13 +141,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/flowervale-street",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/flowervale-street",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "The Drama",
@@ -167,13 +167,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-drama",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-drama",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
+  },
+  {
+    "title": "New Year's Eve",
+    "year": 2011,
+    "type": "movie",
+    "platform": "hbo_max",
+    "release_date": "2011-01-01",
+    "overview": "Top 8 trending movie on Hbo Max. The lives of several couples and singles in New York intertwine over the course of New Year's Eve.",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/304253586/s592/new-years-eve.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/304253586/s592/new-years-eve.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/new-years-eve",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/new-years-eve",
+    "content_type": "platform_release",
+    "published_at": "2011-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Tony",
@@ -181,7 +205,7 @@
     "type": "movie",
     "platform": "hbo_max",
     "release_date": "2026-01-01",
-    "overview": "Top 8 trending movie on Hbo Max. A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+    "overview": "Top 9 trending movie on Hbo Max. A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
     "genres": [
       "Comedy",
       "Drama"
@@ -191,39 +215,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/tony-2026",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/tony-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
-  },
-  {
-    "title": "Dirty Harry",
-    "year": 1971,
-    "type": "movie",
-    "platform": "hbo_max",
-    "release_date": "1971-01-01",
-    "overview": "Top 9 trending movie on Hbo Max. When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath.",
-    "genres": [
-      "Action",
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/175729548/s592/dirty-harry.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/175729548/s592/dirty-harry.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/dirty-harry",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/dirty-harry",
-    "content_type": "platform_release",
-    "published_at": "1971-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Jumanji",
@@ -243,13 +241,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/jumanji",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/jumanji",
     "content_type": "platform_release",
     "published_at": "1995-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Harry Potter",
@@ -270,13 +268,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "The Pitt",
@@ -293,13 +291,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-pitt",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-pitt",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Cupertino",
@@ -316,13 +314,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/cupertino",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/cupertino",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Schitt's Creek",
@@ -339,36 +337,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/schitts-creek",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/schitts-creek",
     "content_type": "platform_release",
     "published_at": "2015-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
-  },
-  {
-    "title": "Making Magic",
-    "year": 2019,
-    "type": "series",
-    "platform": "hbo_max",
-    "release_date": "2019-01-01",
-    "overview": "Top 5 trending series on Hbo Max. A look behind the scenes into the making of the Australian natural history series, Magical Land of Oz.",
-    "genres": [
-      "Documentary"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/359977694/s592/making-magic.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/359977694/s592/making-magic.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/making-magic",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/making-magic",
-    "content_type": "platform_release",
-    "published_at": "2019-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Friends",
@@ -376,7 +351,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "1994-01-01",
-    "overview": "Top 6 trending series on Hbo Max. The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+    "overview": "Top 5 trending series on Hbo Max. The personal and professional lives of six friends living in the Manhattan borough of New York City.",
     "genres": [
       "Comedy",
       "Romance"
@@ -386,38 +361,36 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/friends",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/friends",
     "content_type": "platform_release",
     "published_at": "1994-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
-    "title": "The Wire",
-    "year": 2002,
+    "title": "Making Magic",
+    "year": 2019,
     "type": "series",
     "platform": "hbo_max",
-    "release_date": "2002-01-01",
-    "overview": "Top 7 trending series on Hbo Max. Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
+    "release_date": "2019-01-01",
+    "overview": "Top 6 trending series on Hbo Max. A look behind the scenes into the making of the Australian natural history series, Magical Land of Oz.",
     "genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
+      "Documentary"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/176159366/s592/the-wire.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/176159366/s592/the-wire.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/359977694/s592/making-magic.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/359977694/s592/making-magic.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/the-wire",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/making-magic",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/the-wire",
+    "article_url": "https://www.justwatch.com/us/tv-show/making-magic",
     "content_type": "platform_release",
-    "published_at": "2002-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "published_at": "2019-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Peacemaker",
@@ -425,7 +398,7 @@
     "type": "series",
     "platform": "hbo_max",
     "release_date": "2022-01-01",
-    "overview": "Top 8 trending series on Hbo Max. The continuing story of Peacemaker, a vainglorious superhero/supervillain who believes in peace at any cost — no matter how many people he has to kill. After a miraculous recovery from his duel with Bloodsport, Peacemaker soon discovers that his freedom comes at a price.",
+    "overview": "Top 7 trending series on Hbo Max. The continuing story of Peacemaker, a vainglorious superhero/supervillain who believes in peace at any cost — no matter how many people he has to kill. After a miraculous recovery from his duel with Bloodsport, Peacemaker soon discovers that his freedom comes at a price.",
     "genres": [
       "Action",
       "Comedy",
@@ -439,13 +412,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/peacemaker-2022",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/peacemaker-2022",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
+  },
+  {
+    "title": "The Wire",
+    "year": 2002,
+    "type": "series",
+    "platform": "hbo_max",
+    "release_date": "2002-01-01",
+    "overview": "Top 8 trending series on Hbo Max. Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/176159366/s592/the-wire.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/176159366/s592/the-wire.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/the-wire",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-wire",
+    "content_type": "platform_release",
+    "published_at": "2002-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "A Knight of the Seven Kingdoms",
@@ -465,13 +463,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/a-knight-of-the-seven-kingdoms-the-hedge-knight",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/a-knight-of-the-seven-kingdoms-the-hedge-knight",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   },
   {
     "title": "Mad Men",
@@ -488,12 +486,12 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/mad-men",
-    "scraped_at": "2027-01-01T13:19:57+00:00",
+    "scraped_at": "2027-01-02T11:52:45+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/mad-men",
     "content_type": "platform_release",
     "published_at": "2007-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:57Z"
+    "updated_at": "2027-01-02T11:52:45Z"
   }
 ]

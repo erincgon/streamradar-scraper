@@ -16,13 +16,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/you-can-see-everything",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Spider-Man: Brand New Day",
@@ -41,13 +41,63 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/spider-man-brand-new-day",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/spider-man-brand-new-day",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
+  },
+  {
+    "title": "Digger",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 3 trending movie on Prime Video. The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/340314707/s592/digger-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/340314707/s592/digger-2026.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/digger-2026",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/digger-2026",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:46Z"
+  },
+  {
+    "title": "The Odyssey",
+    "year": 2026,
+    "type": "movie",
+    "platform": "prime_video",
+    "release_date": "2026-01-01",
+    "overview": "Top 4 trending movie on Prime Video. Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/347473608/s592/the-odyssey-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/347473608/s592/the-odyssey-2026.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/movie/the-odyssey-2026",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/movie/the-odyssey-2026",
+    "content_type": "platform_release",
+    "published_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "The Further Mis-Adventures of Cliff Booth",
@@ -55,7 +105,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 3 trending movie on Prime Video. Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "overview": "Top 5 trending movie on Prime Video. Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
     "genres": [
       "Action",
       "Comedy",
@@ -68,38 +118,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-adventures-of-cliff-booth",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
-  },
-  {
-    "title": "Digger",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 4 trending movie on Prime Video. The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Sci-Fi"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/340314707/s592/digger-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/340314707/s592/digger-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/digger-2026",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/digger-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Heart of the Beast",
@@ -107,7 +132,7 @@
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 5 trending movie on Prime Video. After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+    "overview": "Top 6 trending movie on Prime Video. After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
     "genres": [
       "Action",
       "Drama",
@@ -118,38 +143,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/heart-of-the-beast",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/heart-of-the-beast",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
-  },
-  {
-    "title": "The Odyssey",
-    "year": 2026,
-    "type": "movie",
-    "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 6 trending movie on Prime Video. Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-    "genres": [
-      "Action",
-      "Drama",
-      "Fantasy"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/347473608/s592/the-odyssey-2026.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/347473608/s592/the-odyssey-2026.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/the-odyssey-2026",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/the-odyssey-2026",
-    "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Wild Horse Nine",
@@ -169,38 +169,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/wild-horse-nine",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/wild-horse-nine",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
-    "title": "Wildwood",
+    "title": "Resident Evil",
     "year": 2026,
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 8 trending movie on Prime Video. A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition.",
+    "overview": "Top 8 trending movie on Prime Video. Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
     "genres": [
       "Action",
-      "Animation",
-      "Fantasy"
+      "Horror",
+      "Sci-Fi"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/354637476/s592/resident-evil-2026.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/354637476/s592/resident-evil-2026.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/wildwood",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/resident-evil-2026",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/wildwood",
+    "article_url": "https://www.justwatch.com/us/movie/resident-evil-2026",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -220,38 +220,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/movie/the-hunger-games-sunrise-on-the-reaping",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
-    "title": "Verity",
+    "title": "Wildwood",
     "year": 2026,
     "type": "movie",
     "platform": "prime_video",
     "release_date": "2026-01-01",
-    "overview": "Top 10 trending movie on Prime Video. Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
+    "overview": "Top 10 trending movie on Prime Video. A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition.",
     "genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
+      "Action",
+      "Animation",
+      "Fantasy"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/345873745/s592/verity.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/345873745/s592/verity.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/354684670/s592/wildwood.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/movie/verity",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "source_url": "https://www.justwatch.com/us/movie/wildwood",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/movie/verity",
+    "article_url": "https://www.justwatch.com/us/movie/wildwood",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Harry Potter",
@@ -272,13 +272,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/untitled-harry-potter-series",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "FROM",
@@ -299,13 +299,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/from",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/from",
     "content_type": "platform_release",
     "published_at": "2022-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "The Story of Film: An Odyssey",
@@ -324,13 +324,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-story-of-film-an-odyssey",
     "content_type": "platform_release",
     "published_at": "2011-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "The Other Bennet Sister",
@@ -349,38 +349,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/the-other-bennet-sister",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/the-other-bennet-sister",
     "content_type": "platform_release",
     "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
-  },
-  {
-    "title": "Emily in Paris",
-    "year": 2020,
-    "type": "series",
-    "platform": "prime_video",
-    "release_date": "2020-01-01",
-    "overview": "Top 5 trending series on Prime Video. A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "poster_image_url": "https://images.justwatch.com/poster/340313716/s592/emily-in-paris.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/340313716/s592/emily-in-paris.webp",
-    "rating": null,
-    "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/emily-in-paris",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
-    "source_name": "Justwatch",
-    "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/emily-in-paris",
-    "content_type": "platform_release",
-    "published_at": "2020-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Yellowjackets",
@@ -388,7 +363,7 @@
     "type": "series",
     "platform": "prime_video",
     "release_date": "2021-01-01",
-    "overview": "Top 6 trending series on Prime Video. A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
+    "overview": "Top 5 trending series on Prime Video. A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness.",
     "genres": [
       "Drama",
       "Horror",
@@ -399,13 +374,38 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/yellowjackets",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/yellowjackets",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
+  },
+  {
+    "title": "Emily in Paris",
+    "year": 2020,
+    "type": "series",
+    "platform": "prime_video",
+    "release_date": "2020-01-01",
+    "overview": "Top 6 trending series on Prime Video. A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things.",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "poster_image_url": "https://images.justwatch.com/poster/340313716/s592/emily-in-paris.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/340313716/s592/emily-in-paris.webp",
+    "rating": null,
+    "trailer_url": null,
+    "source_url": "https://www.justwatch.com/us/tv-show/emily-in-paris",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
+    "source_name": "Justwatch",
+    "source_domain": "justwatch.com",
+    "article_url": "https://www.justwatch.com/us/tv-show/emily-in-paris",
+    "content_type": "platform_release",
+    "published_at": "2020-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Only Murders in the Building",
@@ -425,13 +425,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building",
     "content_type": "platform_release",
     "published_at": "2021-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Bad Monkey",
@@ -450,13 +450,13 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/bad-monkey",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/bad-monkey",
     "content_type": "platform_release",
     "published_at": "2024-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
     "title": "Stick",
@@ -475,37 +475,37 @@
     "rating": null,
     "trailer_url": null,
     "source_url": "https://www.justwatch.com/us/tv-show/stick",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
     "article_url": "https://www.justwatch.com/us/tv-show/stick",
     "content_type": "platform_release",
     "published_at": "2025-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "updated_at": "2027-01-02T11:52:46Z"
   },
   {
-    "title": "Nocturne",
-    "year": 2026,
+    "title": "The Devil's Hour",
+    "year": 2022,
     "type": "series",
     "platform": "prime_video",
-    "release_date": "2026-01-01",
-    "overview": "Top 10 trending series on Prime Video. When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
+    "release_date": "2022-01-01",
+    "overview": "Top 10 trending series on Prime Video. Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
     "genres": [
-      "Crime",
       "Drama",
+      "Sci-Fi",
       "Thriller"
     ],
-    "poster_image_url": "https://images.justwatch.com/poster/354518072/s592/nocturne.webp",
-    "backdrop_image_url": "https://images.justwatch.com/poster/354518072/s592/nocturne.webp",
+    "poster_image_url": "https://images.justwatch.com/poster/358533267/s592/the-devils-hour.webp",
+    "backdrop_image_url": "https://images.justwatch.com/poster/358533267/s592/the-devils-hour.webp",
     "rating": null,
     "trailer_url": null,
-    "source_url": "https://www.justwatch.com/us/tv-show/nocturne",
-    "scraped_at": "2027-01-01T13:19:58+00:00",
+    "source_url": "https://www.justwatch.com/us/tv-show/the-devils-hour",
+    "scraped_at": "2027-01-02T11:52:46+00:00",
     "source_name": "Justwatch",
     "source_domain": "justwatch.com",
-    "article_url": "https://www.justwatch.com/us/tv-show/nocturne",
+    "article_url": "https://www.justwatch.com/us/tv-show/the-devils-hour",
     "content_type": "platform_release",
-    "published_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2027-01-01T13:19:58Z"
+    "published_at": "2022-01-01T00:00:00Z",
+    "updated_at": "2027-01-02T11:52:46Z"
   }
 ]
